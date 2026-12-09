@@ -6,7 +6,7 @@
 [![Build](https://img.shields.io/badge/Build-Passing-brightgreen)]()
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
-A faithful **native port of Super Mario World (SNES) to Sega Genesis/Mega Drive**, built from the ground up using the [SMW decompilation](https://github.com/smw-decomp/smw) as reference. No emulation — pure Genesis hardware code running on SGDK.
+A faithful **native port of Super Mario World (SNES) to Sega Genesis/Mega Drive**, built from the ground up using the [SMW decompilation](https://github.com/snesrev/smw) as reference. No emulation — pure Genesis hardware code running on SGDK.
 
 ---
 
@@ -238,9 +238,15 @@ Mega_Mario_World/
 
 ---
 
+## 📖 Based On
+
+This port was developed by studying and referencing the **[SMW Decompilation Project](https://github.com/snesrev/smw)** by the SNESRev team. Their exhaustive reverse-engineering work (C code reconstruction, variable mapping, routine documentation) made this faithful port possible. No decompiled code is copied directly — all Genesis code is original, written from scratch following the decompilation's logic and data structures.
+
+---
+
 ## 🙏 Acknowledgments
 
-- **[SMW Decompilation Project](https://github.com/smw-decomp/smw)** — The definitive reference for SMW's engine
+- **[SMW Decompilation Project](https://github.com/snesrev/smw)** — The definitive reference for SMW's engine
 - **[SGDK](https://github.com/Stephane-D/SGDK)** — Stephane Dallongeville's excellent Genesis dev kit
 - **[Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX)** — Accurate emulator for validation
 - **bsnes/higan** — Cycle-accurate SNES reference
