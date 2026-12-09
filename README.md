@@ -1,161 +1,161 @@
-# Mega Mario World — Native Sega Genesis Port
+# Mega Mario World — Port Nativo para Sega Genesis
 
-[![Platform](https://img.shields.io/badge/Platform-Sega%20Genesis%2FMega%20Drive-blue)](https://en.wikipedia.org/wiki/Sega_Genesis)
+[![Plataforma](https://img.shields.io/badge/Plataforma-Sega%20Genesis%2FMega%20Drive-blue)](https://en.wikipedia.org/wiki/Sega_Genesis)
 [![SDK](https://img.shields.io/badge/SDK-SGDK%202.11-green)](https://github.com/Stephane-D/SGDK)
-[![Language](https://img.shields.io/badge/Language-C%20%2F%20Assembly-orange)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![Build](https://img.shields.io/badge/Build-Passing-brightgreen)]()
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Lenguaje](https://img.shields.io/badge/Lenguaje-C%20%2F%20Assembly-orange)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![Build](https://img.shields.io/badge/Build-Pasando-brightgreen)]()
+[![Licencia](https://img.shields.io/badge/Licencia-MIT-yellow)](LICENSE)
 
-A faithful **native port of Super Mario World (SNES) to Sega Genesis/Mega Drive**, built from the ground up using the [SMW decompilation](https://github.com/snesrev/smw) as reference. No emulation — pure Genesis hardware code running on SGDK.
-
----
-
-## 🎮 Current State
-
-| Feature | Status |
-|---------|--------|
-| **Title Screen** | ✅ Complete (Nintendo Presents → Title → Menu) |
-| **Overworld Map** | ✅ Yoshi's Island map with level entry |
-| **"MARIO START!" Sequence** | ✅ Frame-accurate to SNES |
-| **Level 105 (Yoshi's Island 1)** | 🟡 Playable — physics, collision, camera, Layer 2 parallax |
-| **Player Physics** | ✅ Sub-pixel precision, slopes, state machine (walk/run/jump/swim/climb/spin/cape) |
-| **Collision System** | ✅ Map16-based, slope detection, redirect tiles, wall-run |
-| **Graphics Pipeline** | ✅ SNES 3bpp/4bpp → Genesis 4bpp, palette remapping, VRAM deduplication |
-| **HUD** | ✅ Lives, coins, score, timer, powerup icon |
-| **Goal Tape** | ✅ Detection works, sequence triggers overworld return |
-| **Enemies** | 🟡 Rex extracted, behavior WIP |
-| **Power-ups** | 🟡 Mushroom/Flower/Star/Feather logic in physics, graphics WIP |
-| **Additional Levels** | ⏳ Extraction tools ready, not yet integrated |
+**Port nativo fiel de Super Mario World (SNES) a Sega Genesis/Mega Drive**, construido desde cero usando la [descompilación de SMW](https://github.com/snesrev/smw) como referencia. Sin emulación — código puro para hardware Genesis corriendo en SGDK.
 
 ---
 
-## 🏗️ Architecture
+## 🎮 Estado Actual
+
+| Característica | Estado |
+|----------------|--------|
+| **Pantalla de Título** | ✅ Completa (Nintendo Presents → Título → Menú) |
+| **Mapa Overworld** | ✅ Mapa Yoshi's Island con entrada a nivel |
+| **Secuencia "MARIO START!"** | ✅ Frame-perfect al SNES original |
+| **Nivel 105 (Yoshi's Island 1)** | 🟡 Jugable — física, colisión, cámara, Layer 2 parallax |
+| **Física del Jugador** | ✅ Precisión sub-píxel, pendientes, máquina de estados (caminar/correr/saltar/nadar/trepar/giro/capa) |
+| **Sistema de Colisión** | ✅ Basado en Map16, detección de pendientes, tiles de redirección, wall-run |
+| **Pipeline de Gráficos** | ✅ SNES 3bpp/4bpp → Genesis 4bpp, remapeo de paletas, deduplicación VRAM |
+| **HUD** | ✅ Vidas, monedas, puntuación, temporizador, icono power-up |
+| **Cinta de Meta** | ✅ Detección funciona, secuencia vuelve al overworld |
+| **Enemigos** | 🟡 Rex extraído, comportamiento WIP |
+| **Power-ups** | 🟡 Lógica hongo/flor/estrella/pluma en física, gráficos WIP |
+| **Niveles Adicionales** | ⏳ Herramientas de extracción listas, no integrados aún |
+
+---
+
+## 🏗️ Arquitectura
 
 ```
 genesis/
 ├── src/
-│   ├── boot/           # ROM header, SEGA logo
-│   ├── core/           # Physics engine (ported from SMW decomp)
-│   │   ├── physics.c        # Main physics tick, collision, state machine
-│   │   └── player_smw.c     # SMW-specific player behavior
-│   ├── engine/         # Game systems
-│   │   ├── player.c         # Rendering, animation, palette
-│   │   ├── world.c          # Level 105 Map16, camera, Layer 2, blocks
-│   │   ├── enemies.c        # Enemy spawning/behavior
-│   │   ├── items.c          # Power-ups, coins, bounce blocks
-│   │   ├── hud.c            # Heads-up display
-│   │   ├── title.c          # Title screen sequence
-│   │   ├── overworld.c      # Overworld map navigation
-│   │   ├── intro.c          # Yoshi's House welcome message
-│   │   ├── goal.c           # Goal tape sequence
-│   │   └── message.c        # In-level message boxes
-│   ├── platform/       # Hardware abstraction
-│   │   └── genesis/physics_adapter.c  # Bridges physics ↔ world queries
-│   └── generated/      # Auto-generated from SMW assets (do not edit manually)
-├── inc/                # Public headers
-├── tools/              # Python extraction/ conversion tools
-│   ├── extract_smw_level.py          # Level 105 Map16 + sprites
-│   ├── extract_smw105_assets.py      # GFX, palettes, Map16 tables
-│   ├── extract_smw105_runtime_*.py   # Runtime VRAM/WRAM captures
-│   ├── convert_all_smw_graphics.py   # All 50 GFX banks
-│   └── verify_smw_graphics.py        # Pixel-perfect validation
-├── assets/             # Converted graphics (source of truth)
-├── doc/                # Technical documentation
-└── build.bat           # Windows build script (uses SGDK)
+│   ├── boot/           # Cabecera ROM, logo SEGA
+│   ├── core/           # Motor de física (portado de descompilación SMW)
+│   │   ├── physics.c        # Tick principal, colisión, máquina de estados
+│   │   └── player_smw.c     # Comportamiento específico SMW del jugador
+│   ├── engine/         # Sistemas de juego
+│   │   ├── player.c         # Renderizado, animación, paleta
+│   │   ├── world.c          # Nivel 105 Map16, cámara, Layer 2, bloques
+│   │   ├── enemies.c        # Spawning/comportamiento enemigos
+│   │   ├── items.c          # Power-ups, monedas, bloques rebote
+│   │   ├── hud.c            # Interfaz de usuario (HUD)
+│   │   ├── title.c          # Secuencia pantalla título
+│   │   ├── overworld.c      # Navegación mapa overworld
+│   │   ├── intro.c          # Mensaje bienvenida Casa de Yoshi
+│   │   ├── goal.c           # Secuencia cinta de meta
+│   │   └── message.c        # Cuadros de mensaje en nivel
+│   ├── platform/       # Abstracción hardware
+│   │   └── genesis/physics_adapter.c  # Puente física ↔ consultas mundo
+│   └── generated/      # Auto-generado desde assets SMW (no editar manualmente)
+├── inc/                # Headers públicos
+├── tools/              # Herramientas Python extracción/conversión
+│   ├── extract_smw_level.py          # Nivel 105 Map16 + sprites
+│   ├── extract_smw105_assets.py      # GFX, paletas, tablas Map16
+│   ├── extract_smw105_runtime_*.py   # Capturas VRAM/WRAM runtime
+│   ├── convert_all_smw_graphics.py   # 50 bancos GFX completos
+│   └── verify_smw_graphics.py        # Validación pixel-perfect
+├── assets/             # Gráficos convertidos (fuente de verdad)
+├── doc/                # Documentación técnica
+└── build.bat           # Script build Windows (usa SGDK)
 ```
 
 ---
 
-## 🛠️ Build Environment
+## 🛠️ Entorno de Build
 
-### Requirements
+### Requisitos
 
-| Tool | Version | Purpose |
-|------|---------|---------|
+| Herramienta | Versión | Propósito |
+|-------------|---------|-----------|
 | **SGDK** | 2.11 | Sega Genesis Development Kit |
-| **Python** | 3.10+ | Asset extraction/conversion tools |
-| **Make** | GNU Make 4.3+ | Build system (included with SGDK) |
-| **GCC** | m68k-elf 12.x | 68000 cross-compiler (included with SGDK) |
+| **Python** | 3.10+ | Herramientas extracción/conversión assets |
+| **Make** | GNU Make 4.3+ | Sistema build (incluido en SGDK) |
+| **GCC** | m68k-elf 12.x | Cross-compilador 68000 (incluido en SGDK) |
 
-### SGDK Installation
+### Instalación SGDK
 
-1. Download [SGDK 2.11](https://github.com/Stephane-D/SGDK/releases/tag/v2.11)
-2. Extract to `C:\sgdk` (or any path)
-3. Add `C:\sgdk\bin` to your **PATH** environment variable
-4. Verify: `make -v` should show GNU Make
+1. Descarga [SGDK 2.11](https://github.com/Stephane-D/SGDK/releases/tag/v2.11)
+2. Extrae a `C:\sgdk` (o cualquier ruta)
+3. Añade `C:\sgdk\bin` a tu **PATH** de entorno
+4. Verifica: `make -v` debe mostrar GNU Make
 
-> **Note**: The build script (`build.bat`) defaults to `C:\sgdk`. Override with `set GDK=your\path` if installed elsewhere.
+> **Nota**: El script `build.bat` usa `C:\sgdk` por defecto. Sobrescribe con `set GDK=tu\ruta` si está en otro lado.
 
 ---
 
-## 🚀 Building
+## 🚀 Compilación
 
-### Quick Build (Windows)
+### Build Rápido (Windows)
 
 ```cmd
 cd genesis
 build.bat
 ```
 
-Output: `out/rom.bin` (~640 KB)
+Salida: `out/rom.bin` (~640 KB)
 
-### Clean Build
+### Build Limpio
 
 ```cmd
 build.bat clean
 build.bat
 ```
 
-### Development Build with VDP Trace
+### Build Desarrollo con VDP Trace
 
-For debugging VRAM/VDP state in emulators:
+Para debuggear estado VRAM/VDP en emuladores:
 
 ```cmd
 make "EXTRA_FLAGS=-DMD_VDP_TRACE" -f makefile.gen
 ```
 
-Then in emulator: `START + B` captures BG A, `START + A` captures BG B, etc. to work RAM.
+En emulador: `START + B` captura BG A, `START + A` captura BG B, etc. a work RAM.
 
 ---
 
-## 🐍 Asset Extraction & Conversion Pipeline
+## 🐍 Pipeline Extracción y Conversión Assets
 
-All tools run from the `genesis/` directory unless noted.
+Todas las tools corren desde `genesis/` salvo que se indique.
 
-### 1. Full SMW Asset Extraction (from `../smw` decompilation)
+### 1. Extracción Completa Assets SMW (desde descompilación `../smw`)
 
 ```cmd
 cd ..\smw
 python assets/restool.py --extract-from-rom
-# Generates smw_assets.dat (178 resources, verified against smw.sfc)
+# Genera smw_assets.dat (178 recursos, verificado contra smw.sfc)
 ```
 
-### 2. Convert All 50 GFX Banks
+### 2. Convertir 50 Bancos GFX Completos
 
 ```cmd
 cd ..\genesis
 python tools/convert_all_smw_graphics.py
-# Output: assets/smw_graphics/ (4bpp Genesis format, palettes RGB333, manifest)
+# Salida: assets/smw_graphics/ (formato 4bpp Genesis, paletas RGB333, manifiesto)
 ```
 
-### 3. Verify Graphics Conversion
+### 3. Verificar Conversión Gráficos
 
 ```cmd
 python tools/verify_smw_graphics.py
-# Pixel-perfect comparison against SNES planar→4bpp conversion
+# Comparación pixel-perfect contra conversión SNES planar→4bpp
 ```
 
-### 4. Extract Level 105 Runtime Assets
+### 4. Extraer Assets Runtime Nivel 105
 
 ```cmd
-# From SNES emulator captures (requires snes_run.py + lr_run.py setup)
+# Desde capturas emulador SNES (requiere snes_run.py + lr_run.py)
 python tools/extract_smw105_assets.py
 python tools/extract_smw105_runtime_tiles.py
 python tools/extract_smw105_runtime_map.py --wram tools/emulators/wram_dump.bin
 python tools/extract_smw105_slope_tables.py
 ```
 
-### 5. Validate Runtime VRAM/Palettes
+### 5. Validar VRAM/Paletas Runtime
 
 ```cmd
 python tools/verify_smw105_vram_tiles.py
@@ -164,96 +164,95 @@ python tools/convert_smw105_runtime_palettes.py
 
 ---
 
-## 🎮 Controls (Genesis 6-Button Pad)
+## 🎮 Controles (Mando Genesis 6 Botones)
 
-| Button | Action |
-|--------|--------|
-| **D-Pad** | Move / Duck / Look up |
-| **B** | Jump / Swim |
-| **C** | Run / Shoot fireball (with Flower) / Spin jump |
-| **A** | Run (alt) / Cape flight |
-| **START** | Pause |
-| **START + DOWN** | Drop reserve item |
-| **MODE** | Drop reserve item (alt) |
-
----
-
-## 📚 Technical Documentation
-
-- [`doc/motor-y-referencia.md`](doc/motor-y-referencia.md) — Engine design & SMW decompilation mapping
-- [`tools/emulators/README.md`](tools/emulators/README.md) — Emulator capture setup
+| Botón | Acción |
+|-------|--------|
+| **D-Pad** | Mover / Agachar / Mirar arriba |
+| **B** | Saltar / Nadar |
+| **C** / **A** | Correr / Disparar bola fuego (con Flor) / Salto giro |
+| **START** | Pausa |
+| **START + ABAJO** | Soltar item reserva |
+| **MODE** | Soltar item reserva (alt) |
 
 ---
 
-## 🔬 Validation Methodology
+## 📚 Documentación Técnica
 
-This port validates correctness at multiple levels:
-
-1. **Asset-level**: Pixel-perfect GFX conversion verified (`verify_smw_graphics.py`)
-2. **VRAM-level**: Runtime VRAM captures compared byte-for-byte between SNES (bsnes/GPGX) and Genesis (SGDK)
-3. **WRAM-level**: Level Map16 extracted from live SNES WRAM at frame 3600, matches Genesis collision/render grid
-4. **Physics-level**: Sub-pixel position, velocity, state machine match SMW decompilation tables
-5. **Behavioral**: Camera scroll, Layer 2 parallax, goal tape detection match SNES frame-by-frame
+- [`doc/motor-y-referencia.md`](doc/motor-y-referencia.md) — Diseño motor y mapeo descompilación SMW
+- [`tools/emulators/README.md`](tools/emulators/README.md) — Configuración capturas emulador
 
 ---
 
-## 📦 Repository Structure for Contributors
+## 🔬 Metodología de Validación
+
+Este port valida correctitud en múltiples niveles:
+
+1. **Nivel Asset**: Conversión GFX pixel-perfect verificada (`verify_smw_graphics.py`)
+2. **Nivel VRAM**: Capturas runtime VRAM comparadas byte-a-byte entre SNES (bsnes/GPGX) y Genesis (SGDK)
+3. **Nivel WRAM**: Map16 nivel extraído de WRAM SNES vivo en frame 3600, coincide con grid colisión/render Genesis
+4. **Nivel Física**: Posición sub-píxel, velocidad, máquina de estados coinciden con tablas descompilación SMW
+5. **Nivel Comportamiento**: Scroll cámara, parallax Layer 2, detección cinta meta coinciden frame-a-frame SNES
+
+---
+
+## 📦 Estructura Repositorio para Colaboradores
 
 ```
 Mega_Mario_World/
-├── genesis/           # This port (SGDK project)
-│   ├── src/           # Hand-written C code
+├── genesis/           # Este port (proyecto SGDK)
+│   ├── src/           # Código C escrito a mano
 │   ├── inc/           # Headers
-│   ├── generated/     # Auto-generated (gitignored in CI, tracked for reproducibility)
-│   ├── assets/        # Converted graphics (tracked)
-│   ├── tools/         # Python extraction tools
-│   └── doc/           # Documentation
-├── smw/               # SMW decompilation submodule (reference only)
-└── sega-genesis-sgdk/ # SGDK submodule (optional, for CI)
+│   ├── generated/     # Auto-generado (gitignored en CI, trackeado para reproducibilidad)
+│   ├── assets/        # Gráficos convertidos (trackeados)
+│   ├── tools/         # Herramientas extracción Python
+│   └── doc/           # Documentación
+├── smw/               # Submódulo descompilación SMW (solo referencia)
+└── sega-genesis-sgdk/ # Submódulo SGDK (opcional, para CI)
 ```
 
 ---
 
-## 🤝 Contributing
+## 🤝 Contribuir
 
-1. **Physics/Engine**: Modify `src/core/physics.c` and `src/core/player_smw.c` — these are direct ports from SMW decomp, keep parity
-2. **Game Systems**: Work in `src/engine/*.c` — follow SGDK patterns
-3. **Assets**: Run extraction tools, don't edit `generated/` or `assets/` manually
-4. **New Levels**: Use `tools/extract_smw_level.py` as template
+1. **Física/Motor**: Modifica `src/core/physics.c` y `src/core/player_smw.c` — son ports directos de descompilación SMW, mantener paridad
+2. **Sistemas Juego**: Trabaja en `src/engine/*.c` — sigue patrones SGDK
+3. **Assets**: Ejecuta tools extracción, no edites `generated/` ni `assets/` manualmente
+4. **Nuevos Niveles**: Usa `tools/extract_smw_level.py` como plantilla
 
-### Code Style
+### Estilo Código
 
-- C99, SGDK conventions
-- `snake_case` for functions/variables
-- `PascalCase` for types
-- Comments in Spanish (project convention)
-
----
-
-## 📄 License
-
-**MIT License** — See [LICENSE](LICENSE)
-
-> **Disclaimer**: This is a fan project for educational/research purposes. Super Mario World © Nintendo. No copyrighted assets are distributed — this repository contains only original code and conversion tools. You must provide your own legal SMW ROM for asset extraction.
+- C99, convenciones SGDK
+- `snake_case` para funciones/variables
+- `PascalCase` para tipos
+- Comentarios en español (convención proyecto)
 
 ---
 
-## 📖 Based On
+## 📄 Licencia
 
-This port was developed by studying and referencing the **[SMW Decompilation Project](https://github.com/snesrev/smw)** by the SNESRev team. Their exhaustive reverse-engineering work (C code reconstruction, variable mapping, routine documentation) made this faithful port possible. No decompiled code is copied directly — all Genesis code is original, written from scratch following the decompilation's logic and data structures.
+**Licencia MIT** — Ver [LICENSE](LICENSE)
 
----
-
-## 🙏 Acknowledgments
-
-- **[SMW Decompilation Project](https://github.com/snesrev/smw)** — The definitive reference for SMW's engine
-- **[SGDK](https://github.com/Stephane-D/SGDK)** — Stephane Dallongeville's excellent Genesis dev kit
-- **[Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX)** — Accurate emulator for validation
-- **bsnes/higan** — Cycle-accurate SNES reference
+> **Descargo**: Proyecto fan para fines educativos/investigación. Super Mario World © Nintendo. No se distribuyen assets con copyright — este repo contiene solo código original y tools conversión. Debes proveer tu propia ROM legal SMW para extracción assets.
 
 ---
 
-## 📊 Build Info (for reproducibility)
+## 📖 Basado En
+
+Este port se desarrolló estudiando y referenciando el **[Proyecto Descompilación SMW](https://github.com/snesrev/smw)** del equipo SNESRev. Su exhaustivo trabajo de ingeniería inversa (reconstrucción código C, mapeo variables, documentación rutinas) hizo posible este port fiel. **No se copia código descompilado directamente** — todo el código Genesis es original, escrito desde cero siguiendo la lógica y estructuras de datos de la descompilación.
+
+---
+
+## 🙏 Agradecimientos
+
+- **[Proyecto Descompilación SMW](https://github.com/snesrev/smw)** — Referencia definitiva del motor SMW
+- **[SGDK](https://github.com/Stephane-D/SGDK)** — Excelente dev kit Genesis de Stéphane Dallongeville
+- **[Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX)** — Emulador preciso para validación
+- **bsnes/higan** — Referencia SNES cycle-accurate
+
+---
+
+## 📊 Info Build (para reproducibilidad)
 
 ```
 SGDK:        2.11
@@ -265,4 +264,4 @@ VRAM Usage:  ~48 KB / 64 KB (tiles + tilemaps)
 RAM Usage:   ~40 KB / 64 KB work RAM
 ```
 
-*Last verified: December 2026*
+*Última verificación: Diciembre 2026*
