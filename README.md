@@ -29,6 +29,16 @@
 
 ---
 
+## ❌ Qué Falta (TODO)
+
+| Área | Estado | Detalles |
+|------|--------|----------|
+| **Juego completo desde Escenario 1** | ⏳ Pendiente | Solo nivel 105 (Yoshi's Island 1) jugable; faltan resto de mundos, transiciones, guardado, Game Over real |
+| **Música** | ❌ No implementada | Driver de audio SGDK (XGM/VGM) + conversión SPC → XGM de temas SMW (overworld, nivel, atletic, castillo, boss, meta, game over) |
+| **Efectos de Sonido (SFX)** | ❌ No implementados | Saltos, monedas, power-ups, enemigos, bloques, pausas, etc. via PSG/FM/PCM en SGDK |
+
+---
+
 ## 🏗️ Arquitectura
 
 ```
