@@ -1,0 +1,23 @@
+Level 105 assets converted from the supported US ROM using decomp source tables.
+level_header=0688DD:3340088027
+tileset=7
+fg_gfx_upload_slots=14,17,1B,15
+genesis_gfx_tiles=512 (source tiles only; 4 GFX slots preserve their SNES 128-tile spacing)
+map16_source=smw/src/smw_05.c:InitializeMap16Pointers
+map16_records=512; each record has four original SNES 8x8 tile descriptors
+layer2_background=rom:0CD900; smw/src/smw_05.c:LoadSublevel+BufferBGTilemap RLE -> 32x27 row-major Map16 IDs; two 16x27 source chunks use kLevelDataLayout_StdHoriz stride 0x1B0
+background_map16_source=SMW ROM bank $0D:$9100 (kMap16Data_Backgrounds)
+layer2_scroll=smw/src/smw_05.c:kLoadLevel_L2HorzScrollSettings=2,kLoadLevel_L2VertScrollSettings=2,initial_y_offset=96
+source_routine=smw/src/smw_00.c:UploadGraphicsFiles
+source_decoder=smw/assets/util.py:decomp
+tile_conversion=SMW 3bpp planar -> Genesis 4bpp packed; GFX $17 synthesized plane 3 follows UploadGraphicsFiles
+color_conversion=SNES BGR555 -> Genesis RGB333, 5-to-3 bit rounded quantization
+gfx_14=rom:0A9348,decoded:3072
+gfx_17=rom:0AA9B4,decoded:3072
+gfx_1B=rom:0ACC66,decoded:3072
+gfx_15=rom:0A9AE8,decoded:3072
+palette_smw105PaletteSky=rom:00B0A0,colors:16
+palette_smw105PaletteBackground=rom:00B0B0,colors:96
+palette_smw105PaletteForeground=rom:00B190,colors:96
+palette_smw105PaletteObjects=rom:00B250,colors:60
+palette_smw105PaletteSprites=rom:00B318,colors:84

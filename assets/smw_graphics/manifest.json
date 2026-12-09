@@ -1,0 +1,3611 @@
+{
+  "source": {
+    "rom": "C:\\proyectos\\Mega_Mario_World\\smw\\smw.sfc",
+    "sha1": "6B47BB75D16514B6A476AA0C73A683A2A4C18765"
+  },
+  "conversion": "Decomp tables kGraphicsPtrs, UploadGraphicsFiles and UploadGraphicsFiles_UploadGFXFile; SNES BGR555 rounded to Genesis RGB333.",
+  "gfx_files": [
+    {
+      "id": 0,
+      "rom_address": "08D9F9",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_00_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "ac5feb138c6e2e55572647373026cf83c31defbea5af05f2660c0cdf68c2bca8"
+      },
+      "genesis": {
+        "file": "gfx_00_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "a367c0be4350b66c43ffb4a3da10fc6fec01a6b9ef139e159f9069a7a9f88fb3"
+      }
+    },
+    {
+      "id": 1,
+      "rom_address": "08E231",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_01_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "e1b78da8bdb5dc79f20b0839b73d5ccfe1a06d78baf54fafd070c98a0c408a2e"
+      },
+      "genesis": {
+        "file": "gfx_01_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "560e7a12590a89bad5379893b3e97d14138c6cdb7ba4dc6251fa7a315d4c0a76"
+      }
+    },
+    {
+      "id": 2,
+      "rom_address": "08ECBB",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_02_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "bb9572c652b4f1951ffa9d0ee39ecd8042792732ac30f71bc9072ccf8cdf6eff"
+      },
+      "genesis": {
+        "file": "gfx_02_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "7643ffe7fa48bdce2b49bb0f4b7a8327ecb98e27d8c92d65b101172fe10fbb89"
+      }
+    },
+    {
+      "id": 3,
+      "rom_address": "08F552",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_03_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "9d2c00c0b21af4e9754c7941350ea2414da04980be746b54d2176fecc5df4c23"
+      },
+      "genesis": {
+        "file": "gfx_03_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "8a9e70a1dad6b95f382940d0edcd274b226331690944ad87f06cddaab53f120c"
+      }
+    },
+    {
+      "id": 4,
+      "rom_address": "08FF7D",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_04_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "ffaf408f0c956847f16e825f6225a61a351cda9a418160d22ab083c01180f9de"
+      },
+      "genesis": {
+        "file": "gfx_04_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "d428cf62c2fcc1d6099d034751d7c444c4a323f8a28653b28fc4ea29f03c53ac"
+      }
+    },
+    {
+      "id": 5,
+      "rom_address": "098963",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_05_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "80c10bbef1246da03107078d9432cfde0006ee3be4765d4417608c659fe7945b"
+      },
+      "genesis": {
+        "file": "gfx_05_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "b40b9db8d230b31f29069927856d28b61318c3ab0bcd1f1f2f07dd11449f3eb0"
+      }
+    },
+    {
+      "id": 6,
+      "rom_address": "09936C",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_06_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "ca0edcc8fe12057296ac0be304691f4f728b2d4548f985d7a34f219b1a64e11a"
+      },
+      "genesis": {
+        "file": "gfx_06_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "fe6482dc2fd11afc72ee7a84040a98b4ec678280d1d17c915c022594705edcf3"
+      }
+    },
+    {
+      "id": 7,
+      "rom_address": "099D10",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_07_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "c1cfea8bea6c80a874b2f905f35f29b80ad7ea345e2792f04870abe14524fdc2"
+      },
+      "genesis": {
+        "file": "gfx_07_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "5ac366bdd27da81f67bb87e4c1c960377fa7eddb7b7d798ffba6f146d83ad903"
+      }
+    },
+    {
+      "id": 8,
+      "rom_address": "09A657",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_08_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "001b80c5cf5c0178cc5de38d76c3e292440c303018ea5093656a1f382d0d2b3e"
+      },
+      "genesis": {
+        "file": "gfx_08_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "978a6a238ea0d3609f96370a218e72d23f91ee9f7f5492739499931b39210117"
+      }
+    },
+    {
+      "id": 9,
+      "rom_address": "09AFA1",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_09_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "b315633605f71e7db8e233c24918633914c91653ff8bc10850a4e08a1812030a"
+      },
+      "genesis": {
+        "file": "gfx_09_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "490e14d5bec2881cc3c0327a08c6ebe230a8d02e5d79e51491614334c1f153fb"
+      }
+    },
+    {
+      "id": 10,
+      "rom_address": "09BA15",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_0a_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "e19124971ecb978ab4526d488780d7deb2eb84239434474b96483b96c3137b34"
+      },
+      "genesis": {
+        "file": "gfx_0a_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "7d2880dd174a0dc139bec9aff69ecec4f3c273b03690c5a100441dfa2a9e8af9"
+      }
+    },
+    {
+      "id": 11,
+      "rom_address": "09C39C",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_0b_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "0671371ed4487ec9960de2a358a03a11b395a15c8875b9a0a826a0ae5f272d26"
+      },
+      "genesis": {
+        "file": "gfx_0b_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "1cd3c9357ccb19c17131968cd1057d147d0da719f0d73e217fe596af58776dd1"
+      }
+    },
+    {
+      "id": 12,
+      "rom_address": "09CD63",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_0c_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "3ed44a949448a06fc8458c5e7f5809a3b657bb33c0947e21dd6acca746c06bf9"
+      },
+      "genesis": {
+        "file": "gfx_0c_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "cbb2e57119fd88c1596fcf8fe9314e04a9e48f2447103e12373f33b841022642"
+      }
+    },
+    {
+      "id": 13,
+      "rom_address": "09D5D2",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_0d_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "3e91029680b32508f09a6221049383516109ee4bfb8e9d8c486208bb422c4776"
+      },
+      "genesis": {
+        "file": "gfx_0d_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "78484f12e4a3017e99770c6a7e724945eb8dcb9ed456d4b7eed4889166cfae6f"
+      }
+    },
+    {
+      "id": 14,
+      "rom_address": "09DDCB",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_0e_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "7e7f6795af45582c427a92215f058eaea311b622ec3cd050bbec43a28c98510c"
+      },
+      "genesis": {
+        "file": "gfx_0e_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "03c014405fb221270be623e8becc9fd71aa486d8e19647024bf85eed0f4f2739"
+      }
+    },
+    {
+      "id": 15,
+      "rom_address": "09E6E5",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_0f_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "5f0c93fe70fc45a1f4add5ab4eb1b966fc0ff2e9645a8b2316364a4ec2adb703"
+      },
+      "genesis": {
+        "file": "gfx_0f_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "7a4b2f61a402539b0c0736f1489e802b18282d0fae69c4a6899ca98174b41b1b"
+      }
+    },
+    {
+      "id": 16,
+      "rom_address": "09EF1E",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_10_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "eedcff499de3ba1fbd60eb680ada16aaadd8a5f2e41f31a2c2910df462aa168a"
+      },
+      "genesis": {
+        "file": "gfx_10_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "0dedc40b3f26636c7005a06a559e1de3b59b87c444f42d3ec45521806d3840a3"
+      }
+    },
+    {
+      "id": 17,
+      "rom_address": "09F7AF",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_11_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "35ff6b6657256dbfae1e6baf7527850305b1bf89ab7fceaa6b3e4dd69d5a2ca5"
+      },
+      "genesis": {
+        "file": "gfx_11_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "103079a9d5a8ceeee00fddcfdd262f9dfaa9668d23796a9542c5323f163d55c7"
+      }
+    },
+    {
+      "id": 18,
+      "rom_address": "09FFBD",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_12_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "a964fca166bab12950a439b7d7eb300a63f1691b83e359e87916ca1c98fcf467"
+      },
+      "genesis": {
+        "file": "gfx_12_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "8c758e926f71b0159be47139a032df71b92734a561689373ec1b153b0c65e680"
+      }
+    },
+    {
+      "id": 19,
+      "rom_address": "0A8910",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_13_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "b902282cd4e6d50ab341280308dfc68814c0cfe79c33eca8f3137726637b22bd"
+      },
+      "genesis": {
+        "file": "gfx_13_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "517d68707e239a9a342eeab52f78f6bcbd44a8844742ac7ffe95f4bcc565a1e5"
+      }
+    },
+    {
+      "id": 20,
+      "rom_address": "0A9348",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_14_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "1e71845675af74cefc685de43b8fd4d38c0cb6512ed107a18cb62dd3911702e4"
+      },
+      "genesis": {
+        "file": "gfx_14_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "f30f1cc8a1d1d33b1cc7f93cc46eebf49e11c045e3427646eef732c2d03d3b09"
+      }
+    },
+    {
+      "id": 21,
+      "rom_address": "0A9AE8",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_15_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "8038e360041ad22f343933283db891967dd1d219cb8a3d290746b8660a443a64"
+      },
+      "genesis": {
+        "file": "gfx_15_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "071f3508c78a183e89c971490a688caab5c3bc56b5dc4bb9fbdadb9924aaaa0b"
+      }
+    },
+    {
+      "id": 22,
+      "rom_address": "0AA374",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_16_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "7680c2eb751e5a1bb5bbd936b9768f0691a666d04e78cceb202836bbadbc192f"
+      },
+      "genesis": {
+        "file": "gfx_16_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "4ad444a4fa713dfa1b635fe33dc05a85b4bda083fecceef738c0b056be49ec31"
+      }
+    },
+    {
+      "id": 23,
+      "rom_address": "0AA9B4",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_17_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "03231d834f8c5261a56439ab5ca72397bfe923c2222e130e0002174379e958d5"
+      },
+      "genesis": {
+        "file": "gfx_17_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "f30e18fe6a77a4b9d58df8787ba3ef16dbdacea6426111f17ac570c7d31f7e54"
+      }
+    },
+    {
+      "id": 24,
+      "rom_address": "0AB2AD",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_18_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "140319ef5a54a3df5519fd20fee8161a08aef978214931690193413c259286a2"
+      },
+      "genesis": {
+        "file": "gfx_18_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "9f5b3434afbe115b15ac852017ef220b15bb47666ec036b969ce37b4fd743bf3"
+      }
+    },
+    {
+      "id": 25,
+      "rom_address": "0ABBE4",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_19_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "6422081a63cbb129c8128518b6712735526fe0dd8fc6a42647e5a32c155a4d9f"
+      },
+      "genesis": {
+        "file": "gfx_19_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "023ac3f3ac44bbe72fa922031a17017bf61199f40b883484489b62ad7b9b61ad"
+      }
+    },
+    {
+      "id": 26,
+      "rom_address": "0AC380",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_1a_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "d2d7b695cef06a2fba620e15f065cbf8b38f56e604277384bf8dde377e03fd00"
+      },
+      "genesis": {
+        "file": "gfx_1a_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "0df5f197b877173abd0af0b76db91a54acdb9ae6b2c5cabae8f06549755b89d2"
+      }
+    },
+    {
+      "id": 27,
+      "rom_address": "0ACC66",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_1b_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "c98a72c7e8d3ca7ef92cb8e76ad8cc8e2eee5feeef5c91dcbc6b4cfba7a2587a"
+      },
+      "genesis": {
+        "file": "gfx_1b_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "8792299353b0d477675ecc1d433464d5b07f1f29739de431ed4f78e32e5f7849"
+      }
+    },
+    {
+      "id": 28,
+      "rom_address": "0AD47E",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_1c_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "a94c8d356fb43481b4c68d559f198a8c4a0b856c6494727547ef187b60be97a2"
+      },
+      "genesis": {
+        "file": "gfx_1c_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "47ca1873a46d97c7f2f6ced53c2df59e34c6c3d2ee5102523cf6c17ad054dfad"
+      }
+    },
+    {
+      "id": 29,
+      "rom_address": "0ADC88",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_1d_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "1295efa60dc75c7d57f5c718a516077f46225e8471a89cc1c629fd0c1c739ca5"
+      },
+      "genesis": {
+        "file": "gfx_1d_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "80382f7ce9e12c5332324b797ddc44a8649bc75b4707db0af38d1821524da320"
+      }
+    },
+    {
+      "id": 30,
+      "rom_address": "0AE67F",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_1e_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "856cd230cf2ce3ab16d48dadaa61b6d28f896542c89780b91fa763b60809724c"
+      },
+      "genesis": {
+        "file": "gfx_1e_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "3f160dd847dec1e92537daa8ebb0eecae2ddea2d3748220eb340c65cf8cd7125"
+      }
+    },
+    {
+      "id": 31,
+      "rom_address": "0AEE43",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_1f_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "73dcf659ecb1d859109fc3eee11f8182279532d8e25dd51f6ddf9c4ad7363bbe"
+      },
+      "genesis": {
+        "file": "gfx_1f_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "53e5a7776b5d905e3995c2785c3ff6f1f24079639422eca8c2a61104cc6cc289"
+      }
+    },
+    {
+      "id": 32,
+      "rom_address": "0AF6A1",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_20_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "29ad9b05dbae2814794594c14a05c7ca1f90f72fbfa162dd3d02cc2bbdfd54c9"
+      },
+      "genesis": {
+        "file": "gfx_20_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "3c44f4128120df18a3637e60d01cc53e7cab8a0e62cf5eae6fbe3523b8611c2f"
+      }
+    },
+    {
+      "id": 33,
+      "rom_address": "0AFF65",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_21_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "61be398ab40ab799d104ff1c771339f64697eecc73df7c67210a335c206d6af2"
+      },
+      "genesis": {
+        "file": "gfx_21_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "e7b08842b784f3c0858ddc42d169987b4cb8e59b99b0be14857970cb237483c5"
+      }
+    },
+    {
+      "id": 34,
+      "rom_address": "0B88CD",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_22_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "366b1474046161aa9be6a17bd57087a665c4ceb8490b2b73963cf060e4448590"
+      },
+      "genesis": {
+        "file": "gfx_22_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "3729f5e2aec385af377906d2a5abbf1df6f1a62356c8e172a210418edbcad28c"
+      }
+    },
+    {
+      "id": 35,
+      "rom_address": "0B91CA",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_23_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "eb8daeca90c353afb420975b285f69b249c1e04c55bcd1248c67bf2bc7c73d91"
+      },
+      "genesis": {
+        "file": "gfx_23_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "48de38c9248aed8cd729ad7b15d6b59495b7cd543f63f07b53551d0913d036a9"
+      }
+    },
+    {
+      "id": 36,
+      "rom_address": "0B9AE5",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_24_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "865ef8b4be755dcaba0507a8a38d359f95e720b3cd785ac7df12ab843779dbfb"
+      },
+      "genesis": {
+        "file": "gfx_24_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "f9fa637fdf3689fd6a21fc3fcfe20161e4e8bf234b517a97182893cca4bef83e"
+      }
+    },
+    {
+      "id": 37,
+      "rom_address": "0BA3B5",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_25_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "6a44e3cc337d60e18f19886d8a9041087280833b0f6d2d560db5debce3844c84"
+      },
+      "genesis": {
+        "file": "gfx_25_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "63817956beb7517ff62b2d9cea29852e65c724fb1ededd51bf4cf07387345f57"
+      }
+    },
+    {
+      "id": 38,
+      "rom_address": "0BAE21",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_26_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "91014c684945e9b6c7b2b8f855881f437a58a9d05e97591758cf6cb3943d0063"
+      },
+      "genesis": {
+        "file": "gfx_26_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "b7860ef1450c5e41449c16a87caf166576bb696af65e2b44d62ce6d3a23b80e4"
+      }
+    },
+    {
+      "id": 39,
+      "rom_address": "0BB744",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_27_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "fc4403e7f21fd39e78be791f57f36cc313e10d018547d9f6b71b0568d641276c"
+      },
+      "genesis": {
+        "file": "gfx_27_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "7fa878fb5e088c2e58af75063b3e892a39e64d597d04f66abfc558b605a5cbef"
+      }
+    },
+    {
+      "id": 40,
+      "rom_address": "0BC06C",
+      "tiles": 128,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_28_snes_planar.bin",
+        "bytes": 2048,
+        "sha256": "b370d7afbad86aede3aeb7c0c041df2d1a542d7fb1cf2a6ade16fd43e676b6c1"
+      },
+      "genesis": {
+        "file": "gfx_28_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "5dce357883203fdccce8a9d48be7da8f96661ec4b7dcd0407ce0412a3f151816"
+      }
+    },
+    {
+      "id": 41,
+      "rom_address": "0BC6A3",
+      "tiles": 128,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_29_snes_planar.bin",
+        "bytes": 2048,
+        "sha256": "9c6b3df89c7acfa6a27c321d6d74cac4831a38c3b3cff86941fe0c9c345fc7c9"
+      },
+      "genesis": {
+        "file": "gfx_29_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "f9739860c0bcdc773b001815e6a39d675fcaac63053f21bd3687ddd9e855a1ad"
+      }
+    },
+    {
+      "id": 42,
+      "rom_address": "0BCB7B",
+      "tiles": 128,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_2a_snes_planar.bin",
+        "bytes": 2048,
+        "sha256": "dac9de90ab00bf8e221532cd96d9abea4ad1e1d2c37f95eba489ca99a08120b0"
+      },
+      "genesis": {
+        "file": "gfx_2a_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "e424c1d5014d76d3750df6e27ed05d93014f28cca6ac3504aacc04be300987f8"
+      }
+    },
+    {
+      "id": 43,
+      "rom_address": "0BD0F0",
+      "tiles": 128,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_2b_snes_planar.bin",
+        "bytes": 2048,
+        "sha256": "76bcd9475918dc737c97152371caa7209b0d020e134fd7085d5f0b512b50bc16"
+      },
+      "genesis": {
+        "file": "gfx_2b_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "3c3e069c11b07c11ad9fe83292aa485478df125f1efda2e3756fc43329ab9ae9"
+      }
+    },
+    {
+      "id": 44,
+      "rom_address": "0BD7B9",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_2c_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "4efb70de411d69b89ce374d26e288e7de7a5c99c4d98994b2199fa73b1a921a2"
+      },
+      "genesis": {
+        "file": "gfx_2c_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "344da27d3bf034eae9c19dec51c7d720403a751c6503afbc382f64f88b5cef09"
+      }
+    },
+    {
+      "id": 45,
+      "rom_address": "0BE006",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_2d_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "473d31b801df0aca9075bd3e9fd9ffa32e40adbb1278c6dade708cf3f594f2d1"
+      },
+      "genesis": {
+        "file": "gfx_2d_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "1a103d0778f66935fabf6ff71cef1929b105b4209829bdb2505bc526fc536217"
+      }
+    },
+    {
+      "id": 46,
+      "rom_address": "0BE936",
+      "tiles": 128,
+      "source_format": "SMW 3bpp planar, 24 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_2e_snes_planar.bin",
+        "bytes": 3072,
+        "sha256": "8672b1eaf3c60a50d36bfc07bccd2f07fd7b4cbdcf02376f6496f550c59ae0d8"
+      },
+      "genesis": {
+        "file": "gfx_2e_4bpp.bin",
+        "bytes": 4096,
+        "sha256": "8fde77ac2f12d8d993c77c125dfae0a4e9dec604773cb946f24a8d063de383b9"
+      }
+    },
+    {
+      "id": 47,
+      "rom_address": "0BF185",
+      "tiles": 64,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_2f_snes_planar.bin",
+        "bytes": 1024,
+        "sha256": "30ae912cbbdc84332000dc19e48be17dcb7921db80f395fef4e1b5edbba719f5"
+      },
+      "genesis": {
+        "file": "gfx_2f_4bpp.bin",
+        "bytes": 2048,
+        "sha256": "82683884719fec6a27f1fd91d25c2117c9104c1031b34f6f6df51ea8fa7310e3"
+      }
+    },
+    {
+      "id": 48,
+      "rom_address": "0BF3BB",
+      "tiles": 96,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_30_snes_planar.bin",
+        "bytes": 1536,
+        "sha256": "de86642c2baa5783ec091a800edc8216621f771fc1a1280f0e3ff67bf1884252"
+      },
+      "genesis": {
+        "file": "gfx_30_4bpp.bin",
+        "bytes": 3072,
+        "sha256": "b20148b98dcf827d7f4cba9a07d22a85ee6afa4f89fda0a3eac0f36b98c5f281"
+      }
+    },
+    {
+      "id": 49,
+      "rom_address": "0BF800",
+      "tiles": 96,
+      "source_format": "SMW 2bpp planar, 16 bytes/tile",
+      "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+      "source": {
+        "file": "gfx_31_snes_planar.bin",
+        "bytes": 1536,
+        "sha256": "6953d788d21c045085889df8dc5c8dbb3da6170c31bfc5bf1daafccdf88dbf81"
+      },
+      "genesis": {
+        "file": "gfx_31_4bpp.bin",
+        "bytes": 3072,
+        "sha256": "960d509f3c387a7c4a751286d44ef951b3cb93a5c08c5c3f851bf0b2baff9c93"
+      }
+    }
+  ],
+  "gfx32_gfx33_special_source_blocks": [
+    {
+      "file": "gfx_32_decompressed_source.bin",
+      "bytes": 23808,
+      "sha256": "da172b71f5f470ac3de86422d6ad831be950b0996d207a0594070b3aa0e57139"
+    },
+    {
+      "file": "gfx_33_decompressed_source.bin",
+      "bytes": 9216,
+      "sha256": "e5292be898af6415b78a3955c223fbb532d29b0ba7779e916c76175b6836a368"
+    }
+  ],
+  "upload_sets": [
+    {
+      "kind": "sprites",
+      "setting": 0,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 2,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 1,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 18,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 3,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 2,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 5,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 3,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 4,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 4,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 6,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 5,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 9,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 6,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 4,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 7,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 6,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 17,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 8,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 32,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 9,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 15,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 10,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 35,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 11,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 13,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 12,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 36,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 14,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 13,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 10,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 14,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 14,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 15,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 16,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 17,
+      "slots": [
+        {
+          "gfx_id": 16,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 15,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 18,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 36,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 19,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 37,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 20,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 19,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 45,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 21,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 1,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 15,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 22,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 38,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 46,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 23,
+      "slots": [
+        {
+          "gfx_id": 33,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 11,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 37,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 10,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 24,
+      "slots": [
+        {
+          "gfx_id": 0,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 13,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 36,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 34,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "sprites",
+      "setting": 25,
+      "slots": [
+        {
+          "gfx_id": 44,
+          "snes_vram_tile": 768,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 48,
+          "snes_vram_tile": 896,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 45,
+          "snes_vram_tile": 1024,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 14,
+          "snes_vram_tile": 1152,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 0,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 25,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 21,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 1,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 24,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 2,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 22,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 3,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 12,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 26,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 4,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 5,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 12,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 7,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 6,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 12,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 22,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 7,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 21,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 8,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 25,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 22,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 9,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 13,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 26,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 10,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 11,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 24,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 12,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 25,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 31,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 13,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 13,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 7,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 14,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 25,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 26,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 15,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 16,
+      "slots": [
+        {
+          "gfx_id": 14,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 15,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 17,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 18,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 19,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 20,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 21,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 22,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 23,
+      "slots": [
+        {
+          "gfx_id": 28,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 29,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 8,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 30,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 24,
+      "slots": [
+        {
+          "gfx_id": 20,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 25,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 44,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    },
+    {
+      "kind": "level_fg_bg",
+      "setting": 25,
+      "slots": [
+        {
+          "gfx_id": 25,
+          "snes_vram_tile": 0,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 23,
+          "snes_vram_tile": 128,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 27,
+          "snes_vram_tile": 256,
+          "tile_capacity": 128
+        },
+        {
+          "gfx_id": 24,
+          "snes_vram_tile": 384,
+          "tile_capacity": 128
+        }
+      ]
+    }
+  ],
+  "palettes": [
+    {
+      "name": "sky",
+      "rom_address": "00B0A0",
+      "colors": 16,
+      "source_snes_bgr555": {
+        "file": "sky_snes_bgr555.bin",
+        "bytes": 32,
+        "sha256": "406dc890da37feeca49523837f295f7ebc8aa874c83f5b14ce2b9afc53ee0b24"
+      },
+      "genesis_rgb333": {
+        "file": "sky_genesis_rgb333.bin",
+        "bytes": 32,
+        "sha256": "36e724219a6c011146c18824322f063ec5c52baaa28bd081555534a3b59c5ae7"
+      }
+    },
+    {
+      "name": "background",
+      "rom_address": "00B0B0",
+      "colors": 96,
+      "source_snes_bgr555": {
+        "file": "background_snes_bgr555.bin",
+        "bytes": 192,
+        "sha256": "a9ae674bd5728c7be936d003ccb538fd913262c3cfd3fb81377e6558741b0016"
+      },
+      "genesis_rgb333": {
+        "file": "background_genesis_rgb333.bin",
+        "bytes": 192,
+        "sha256": "0adb2b9f9921f128dc54df41325d913e3bb40bb9f5609c7b1493adae199f2687"
+      }
+    },
+    {
+      "name": "layer3",
+      "rom_address": "00B170",
+      "colors": 16,
+      "source_snes_bgr555": {
+        "file": "layer3_snes_bgr555.bin",
+        "bytes": 32,
+        "sha256": "14e347e382574c7c55ebad51f3e8aad95bd96583258dd8ff5eaf8bf776315660"
+      },
+      "genesis_rgb333": {
+        "file": "layer3_genesis_rgb333.bin",
+        "bytes": 32,
+        "sha256": "517d0992f5ff1306f08fd575f391c723a12d3ad49a8f6e6366bcc4a11d4cc954"
+      }
+    },
+    {
+      "name": "foreground",
+      "rom_address": "00B190",
+      "colors": 96,
+      "source_snes_bgr555": {
+        "file": "foreground_snes_bgr555.bin",
+        "bytes": 192,
+        "sha256": "1e2456f6f8b87c25aaf2e0c62bc047c045c5cf0a5282bb7a292e1c8a468655ab"
+      },
+      "genesis_rgb333": {
+        "file": "foreground_genesis_rgb333.bin",
+        "bytes": 192,
+        "sha256": "9124a37dcbf125290aebf58dcba4f0324c542e57179f97a91f4ec259e73e2d5f"
+      }
+    },
+    {
+      "name": "objects",
+      "rom_address": "00B250",
+      "colors": 60,
+      "source_snes_bgr555": {
+        "file": "objects_snes_bgr555.bin",
+        "bytes": 120,
+        "sha256": "c10c1ee3e978214677328b9dda1f06eeff705a434ecae5cc249b42319912e465"
+      },
+      "genesis_rgb333": {
+        "file": "objects_genesis_rgb333.bin",
+        "bytes": 120,
+        "sha256": "5980af2982087b5e80f9d7048b58b2a67d9de5a12f42a506afce17232c68b891"
+      }
+    },
+    {
+      "name": "player",
+      "rom_address": "00B2C8",
+      "colors": 40,
+      "source_snes_bgr555": {
+        "file": "player_snes_bgr555.bin",
+        "bytes": 80,
+        "sha256": "b488d3465353fcda70464956a8e449c3a7682ef8f200ad8c833da52f88dfbc6f"
+      },
+      "genesis_rgb333": {
+        "file": "player_genesis_rgb333.bin",
+        "bytes": 80,
+        "sha256": "7350788b2e83c0444da43fcbf94c5a0825c6c3f12d5fcc5bd5b3bec039a3771d"
+      }
+    },
+    {
+      "name": "sprites",
+      "rom_address": "00B318",
+      "colors": 84,
+      "source_snes_bgr555": {
+        "file": "sprites_snes_bgr555.bin",
+        "bytes": 168,
+        "sha256": "cf26f3f5320a9015fb5e73577700fec38e3bbbee4b36f5dddc9c3850cc676b59"
+      },
+      "genesis_rgb333": {
+        "file": "sprites_genesis_rgb333.bin",
+        "bytes": 168,
+        "sha256": "03ebcb08ad80fac7ede76365086710ec68a711622a34f86fec9be98287dbe5b0"
+      }
+    },
+    {
+      "name": "yoshi_berry",
+      "rom_address": "00B674",
+      "colors": 21,
+      "source_snes_bgr555": {
+        "file": "yoshi_berry_snes_bgr555.bin",
+        "bytes": 42,
+        "sha256": "302ffc6db0417047b276eb5519cc7adb3f71cd0ac35b4243c039608fce41ccc1"
+      },
+      "genesis_rgb333": {
+        "file": "yoshi_berry_genesis_rgb333.bin",
+        "bytes": 42,
+        "sha256": "bad52c9b09dd74d5399f128c9379742aab783f554c3f9242778808c8ee558bcd"
+      }
+    },
+    {
+      "name": "flashing",
+      "rom_address": "00B60C",
+      "colors": 16,
+      "source_snes_bgr555": {
+        "file": "flashing_snes_bgr555.bin",
+        "bytes": 32,
+        "sha256": "d823a6d8b7f80048aa7ac9d99488d81605e71798e5f06e78692d4b1c4980b9a0"
+      },
+      "genesis_rgb333": {
+        "file": "flashing_genesis_rgb333.bin",
+        "bytes": 32,
+        "sha256": "670cab9c9d00064e68de94e3c77553966891053a0dc479c98f8c7bd4390e8438"
+      }
+    },
+    {
+      "name": "overworld_objects",
+      "rom_address": "00B528",
+      "colors": 42,
+      "source_snes_bgr555": {
+        "file": "overworld_objects_snes_bgr555.bin",
+        "bytes": 84,
+        "sha256": "ad44438ffdb493158eee24a359fe11ab6325dee8ae6c3180f96a3e242ebd7627"
+      },
+      "genesis_rgb333": {
+        "file": "overworld_objects_genesis_rgb333.bin",
+        "bytes": 84,
+        "sha256": "a62d70fdc3bbacaf2bd38d0a5b4623cf2a5a5ceefa12b0b87d4da3e780fde261"
+      }
+    },
+    {
+      "name": "overworld_sprites",
+      "rom_address": "00B57C",
+      "colors": 56,
+      "source_snes_bgr555": {
+        "file": "overworld_sprites_snes_bgr555.bin",
+        "bytes": 112,
+        "sha256": "c518ac404a87102f340b41b9d23f1feaf5c0e0657f157d1f258a07861c24c9ac"
+      },
+      "genesis_rgb333": {
+        "file": "overworld_sprites_genesis_rgb333.bin",
+        "bytes": 112,
+        "sha256": "b3cdec8d88c1020e5bafe43e7848806f4e706d70761d46dd5d16628a2f27433b"
+      }
+    },
+    {
+      "name": "overworld_b5ec",
+      "rom_address": "00B5EC",
+      "colors": 16,
+      "source_snes_bgr555": {
+        "file": "overworld_b5ec_snes_bgr555.bin",
+        "bytes": 32,
+        "sha256": "bfcd3ce56b530ca1aa048e12fec722c817e3dd712c50b3cbca65f674e4865fc4"
+      },
+      "genesis_rgb333": {
+        "file": "overworld_b5ec_genesis_rgb333.bin",
+        "bytes": 32,
+        "sha256": "13868a2f74921bea5455f5662ebad491958da435679ea39b0de9c03d533e1744"
+      }
+    },
+    {
+      "name": "overworld_areas",
+      "rom_address": "00B3D8",
+      "colors": 168,
+      "source_snes_bgr555": {
+        "file": "overworld_areas_snes_bgr555.bin",
+        "bytes": 336,
+        "sha256": "4c76c58b9de36018541a6550eb5da5f1a6ebacd6150a65b1250280e915f12f2f"
+      },
+      "genesis_rgb333": {
+        "file": "overworld_areas_genesis_rgb333.bin",
+        "bytes": 336,
+        "sha256": "b4f684eb7856bf9a25f0895ec7a4e729f41e8ab7859eda3020b7828bcf7822f5"
+      }
+    },
+    {
+      "name": "overworld_areas_passed",
+      "rom_address": "00B732",
+      "colors": 168,
+      "source_snes_bgr555": {
+        "file": "overworld_areas_passed_snes_bgr555.bin",
+        "bytes": 336,
+        "sha256": "b7ee8dd191146e671a57806beb5aa4b1ec338aa891305fa160d46b309eab09cc"
+      },
+      "genesis_rgb333": {
+        "file": "overworld_areas_passed_genesis_rgb333.bin",
+        "bytes": 336,
+        "sha256": "9cd8127460317ea3a598cf850758230e2b9a39063a282b29a91053c9fce08ba9"
+      }
+    },
+    {
+      "name": "bowser",
+      "rom_address": "00B69E",
+      "colors": 56,
+      "source_snes_bgr555": {
+        "file": "bowser_snes_bgr555.bin",
+        "bytes": 112,
+        "sha256": "73d4eedbd07124d199f9808a163920a075fd074e8c7d58171020ba653846f324"
+      },
+      "genesis_rgb333": {
+        "file": "bowser_genesis_rgb333.bin",
+        "bytes": 112,
+        "sha256": "f0545cbe4a0757b1f3eb97d389f3bd153af5d62b4dcc622870aaf3b787841a5b"
+      }
+    },
+    {
+      "name": "layer3_smasher",
+      "rom_address": "00B66C",
+      "colors": 4,
+      "source_snes_bgr555": {
+        "file": "layer3_smasher_snes_bgr555.bin",
+        "bytes": 8,
+        "sha256": "4e6b93ef877a254e04c25d8c46409aa3ab7cf3c8910c66eefb333ddf1730f460"
+      },
+      "genesis_rgb333": {
+        "file": "layer3_smasher_genesis_rgb333.bin",
+        "bytes": 8,
+        "sha256": "5015600df63f786d28a05569529a28b4e05bb68c4c3f4ba75cb00d4fe1dcacc7"
+      }
+    },
+    {
+      "name": "kHandlePaletteFades_DATA_00AE65",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 3,
+      "source_snes_bgr555": {
+        "file": "khandlepalettefades_data_00ae65_snes_bgr555.bin",
+        "bytes": 6,
+        "sha256": "d8c655cba0ff93d10c878b958a816fa67e6de8279181dd7efb7299dc8c393f76"
+      },
+      "genesis_rgb333": {
+        "file": "khandlepalettefades_data_00ae65_genesis_rgb333.bin",
+        "bytes": 6,
+        "sha256": "644e2f413eccf93157548ade1d65b452f7381668986d0a9b5a978a06107934fb"
+      }
+    },
+    {
+      "name": "kHandlePaletteFades_DATA_00AE6B",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 3,
+      "source_snes_bgr555": {
+        "file": "khandlepalettefades_data_00ae6b_snes_bgr555.bin",
+        "bytes": 6,
+        "sha256": "1f50d852bc718f6778f68f74391989785f3c8f14fa8fa39d93d4c8f58c26d9fa"
+      },
+      "genesis_rgb333": {
+        "file": "khandlepalettefades_data_00ae6b_genesis_rgb333.bin",
+        "bytes": 6,
+        "sha256": "90ace1aa377719cc4fd3589d5d59523e961c8fee029cb8e7cd9fc5bfb4502005"
+      }
+    },
+    {
+      "name": "kHandlePaletteFades_DATA_00AE71",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 3,
+      "source_snes_bgr555": {
+        "file": "khandlepalettefades_data_00ae71_snes_bgr555.bin",
+        "bytes": 6,
+        "sha256": "d26896867e0fdced713a45af689718cef914a134340302dfe44bb4517272d501"
+      },
+      "genesis_rgb333": {
+        "file": "khandlepalettefades_data_00ae71_genesis_rgb333.bin",
+        "bytes": 6,
+        "sha256": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44"
+      }
+    },
+    {
+      "name": "kHandlePaletteFades_DATA_00AE77",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 64,
+      "source_snes_bgr555": {
+        "file": "khandlepalettefades_data_00ae77_snes_bgr555.bin",
+        "bytes": 128,
+        "sha256": "b1e3e09923e6dbc05b9feb5751ec3fee0c60470cf72258a1a2a2b7e07dbed6b5"
+      },
+      "genesis_rgb333": {
+        "file": "khandlepalettefades_data_00ae77_genesis_rgb333.bin",
+        "bytes": 128,
+        "sha256": "27190df0ff4ef7eeba8d8f2cb885398b4856527b620918570c631e76115a2bfe"
+      }
+    },
+    {
+      "name": "kHandlePaletteFades_DATA_00AEF7",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 16,
+      "source_snes_bgr555": {
+        "file": "khandlepalettefades_data_00aef7_snes_bgr555.bin",
+        "bytes": 32,
+        "sha256": "526c2a0a350e88f71b97cb59ec0e76b8c540bcbf9d713db5f4ebf461c6a53403"
+      },
+      "genesis_rgb333": {
+        "file": "khandlepalettefades_data_00aef7_genesis_rgb333.bin",
+        "bytes": 32,
+        "sha256": "4edff9a18c91306ee38fee881ae14f159438ad96e5db456b889ba6195f71396d"
+      }
+    },
+    {
+      "name": "kGlobalPalettes_BowserEnd",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 6,
+      "source_snes_bgr555": {
+        "file": "kglobalpalettes_bowserend_snes_bgr555.bin",
+        "bytes": 12,
+        "sha256": "7844f46080da99eb1d3eb976189392c64f56f420d09067be617fd9e73054615f"
+      },
+      "genesis_rgb333": {
+        "file": "kglobalpalettes_bowserend_genesis_rgb333.bin",
+        "bytes": 12,
+        "sha256": "8d3ed42ba7a0a5296f7f6a6c895cc2ba854e2a095c9223ee818b513c662ab0bf"
+      }
+    },
+    {
+      "name": "kGlobalPalettes_B3CC",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 6,
+      "source_snes_bgr555": {
+        "file": "kglobalpalettes_b3cc_snes_bgr555.bin",
+        "bytes": 12,
+        "sha256": "2b98b1c613881208e6d6c98dbd2ea8240023358e8bdf82f095bc69d2931246b6"
+      },
+      "genesis_rgb333": {
+        "file": "kglobalpalettes_b3cc_genesis_rgb333.bin",
+        "bytes": 12,
+        "sha256": "50c7de198800288eb7161b641ff1a1df24ee787da1f58a0b35b00633612b84f5"
+      }
+    },
+    {
+      "name": "kGlobalPalettes_EndingLuigi",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 6,
+      "source_snes_bgr555": {
+        "file": "kglobalpalettes_endingluigi_snes_bgr555.bin",
+        "bytes": 12,
+        "sha256": "8b25dc4c6617f9d2612ddbe45c9610e965d9c8fda728467d5dc6c4ed00e4d74e"
+      },
+      "genesis_rgb333": {
+        "file": "kglobalpalettes_endingluigi_genesis_rgb333.bin",
+        "bytes": 12,
+        "sha256": "d1296240cf8eb245771aa7c58f9b6d4c343d367aad18d49389c73469a3f3b342"
+      }
+    },
+    {
+      "name": "kGlobalPalettes_EndingMario",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 6,
+      "source_snes_bgr555": {
+        "file": "kglobalpalettes_endingmario_snes_bgr555.bin",
+        "bytes": 12,
+        "sha256": "5e7661a9d304d650c0b39c6d75d46e37c395b28e3d9c09e3e59a7f288d44a35a"
+      },
+      "genesis_rgb333": {
+        "file": "kglobalpalettes_endingmario_genesis_rgb333.bin",
+        "bytes": 12,
+        "sha256": "4dcfa4d71ffda7bf38e2b4427643154fefff62c972cdc3aebc2154eb28aeead4"
+      }
+    },
+    {
+      "name": "kGlobalPalettes_EndingToadstool",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 6,
+      "source_snes_bgr555": {
+        "file": "kglobalpalettes_endingtoadstool_snes_bgr555.bin",
+        "bytes": 12,
+        "sha256": "402e6edc21b7ba8c205a10119e64d601a878c44b9db9fde60d5f51aac94d3600"
+      },
+      "genesis_rgb333": {
+        "file": "kglobalpalettes_endingtoadstool_genesis_rgb333.bin",
+        "bytes": 12,
+        "sha256": "fd150e2565fbb02ef815668474a75324b948d1b9e1ecaa1f442d6451163031a7"
+      }
+    },
+    {
+      "name": "kPlayerGFXRt_PalettePointers",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 8,
+      "source_snes_bgr555": {
+        "file": "kplayergfxrt_palettepointers_snes_bgr555.bin",
+        "bytes": 16,
+        "sha256": "106490169f302efa68fdf77f9b3aa448024338f1cd499221b59e1e8e1c6c1809"
+      },
+      "genesis_rgb333": {
+        "file": "kplayergfxrt_palettepointers_genesis_rgb333.bin",
+        "bytes": 16,
+        "sha256": "39474eee2bc2bfe94513303dd53ab3a8d01515917be1e384d83f63ba3ffdef2c"
+      }
+    },
+    {
+      "name": "kUpdatePaletteFromIndexedTable_DATA_00A47F",
+      "source_file": "smw/src/smw_00.c",
+      "colors": 3,
+      "source_snes_bgr555": {
+        "file": "kupdatepalettefromindexedtable_data_00a47f_snes_bgr555.bin",
+        "bytes": 6,
+        "sha256": "7255cc6eec3f36311c7aac87ad869d0523e3774c44589ce6067ad06a85dea7de"
+      },
+      "genesis_rgb333": {
+        "file": "kupdatepalettefromindexedtable_data_00a47f_genesis_rgb333.bin",
+        "bytes": 6,
+        "sha256": "2d2ca61278beb07931f43f06d159a0ca29c56f7c2f270e364493d3eea7f80379"
+      }
+    },
+    {
+      "name": "kSpr01F_MagiKoopa_MagiKoopaFadePalettes",
+      "source_file": "smw/src/smw_03.c",
+      "colors": 64,
+      "source_snes_bgr555": {
+        "file": "kspr01f_magikoopa_magikoopafadepalettes_snes_bgr555.bin",
+        "bytes": 128,
+        "sha256": "2ef7beee233f7c13db8ad936b618fb6f3dcc1ab565bd681409f3fdd43357dc5c"
+      },
+      "genesis_rgb333": {
+        "file": "kspr01f_magikoopa_magikoopafadepalettes_genesis_rgb333.bin",
+        "bytes": 128,
+        "sha256": "1289090512e8248b1068a871913e36b78a97d42ca7a37f894a99aab2033f9ffa"
+      }
+    },
+    {
+      "name": "kBooFadePalettes",
+      "source_file": "smw/src/smw_03.c",
+      "colors": 64,
+      "source_snes_bgr555": {
+        "file": "kboofadepalettes_snes_bgr555.bin",
+        "bytes": 128,
+        "sha256": "49446d655a98c97407cbb200c8911f6110c4819830fe42f478f2b2bd0f6dae44"
+      },
+      "genesis_rgb333": {
+        "file": "kboofadepalettes_genesis_rgb333.bin",
+        "bytes": 128,
+        "sha256": "6b687a3c6735b953975bbbe79d3963bee9688a7611bb1f64ef110843274df43b"
+      }
+    },
+    {
+      "name": "kOwYoshiPalette",
+      "source_file": "smw/src/smw_04.c",
+      "colors": 4,
+      "source_snes_bgr555": {
+        "file": "kowyoshipalette_snes_bgr555.bin",
+        "bytes": 8,
+        "sha256": "7d5a0ca0a50ad339d201540b155c9ac6568b4d3176a9594b15f8c615761ccd6e"
+      },
+      "genesis_rgb333": {
+        "file": "kowyoshipalette_genesis_rgb333.bin",
+        "bytes": 8,
+        "sha256": "830c36064389b2cccf203320175135214c8af5e33fc4eda15207aef76bc1c0f9"
+      }
+    }
+  ],
+  "stripe_image_streams_snes_native": [
+    {
+      "index": 0,
+      "rom_address": "05B375",
+      "file": "stripe_00.snes.bin",
+      "bytes": 905,
+      "sha256": "676650db981e0c780f325ed0070c32bbd58d22b51c19d8a5d1616b18247f0485"
+    },
+    {
+      "index": 1,
+      "rom_address": "04A400",
+      "file": "stripe_01.snes.bin",
+      "bytes": 307,
+      "sha256": "a6093655781dfd1fb5d79fa164df1f5c72358a5153f75b733fc0b2506659724e"
+    },
+    {
+      "index": 2,
+      "rom_address": "05B0FF",
+      "file": "stripe_02.snes.bin",
+      "bytes": 7,
+      "sha256": "67a1a305fdf35742958546f563a17a5b98ff721d5d0099d3a7faabc98549d8eb"
+    },
+    {
+      "index": 3,
+      "rom_address": "05B91C",
+      "file": "stripe_03.snes.bin",
+      "bytes": 31,
+      "sha256": "cbf6403a6a0d8bee7feae6aac5c963ca79a51b06a34bcb978f4b5921c8c0ac43"
+    },
+    {
+      "index": 4,
+      "rom_address": "0CB800",
+      "file": "stripe_04.snes.bin",
+      "bytes": 447,
+      "sha256": "83d50c9ec935d20845459a9a9aea1849f43bef0919e749180639e33cc8e207d6"
+    },
+    {
+      "index": 5,
+      "rom_address": "05B872",
+      "file": "stripe_05.snes.bin",
+      "bytes": 85,
+      "sha256": "6260fa836b58f4edb42343680fbec38deee7ba36351b6d773621c94bd6a40a39"
+    },
+    {
+      "index": 6,
+      "rom_address": "04819F",
+      "file": "stripe_06.snes.bin",
+      "bytes": 65,
+      "sha256": "f8d45edf617da32061bc64a8005a60a27248ae696fdd6383b06be7f3485f6bd7"
+    },
+    {
+      "index": 7,
+      "rom_address": "0481E0",
+      "file": "stripe_07.snes.bin",
+      "bytes": 49,
+      "sha256": "931040004ccedcf6cb7217a0744587af93b3ad05f6ebaf455fda8826329eead5"
+    },
+    {
+      "index": 8,
+      "rom_address": "04F499",
+      "file": "stripe_08.snes.bin",
+      "bytes": 25,
+      "sha256": "49341008fefca5f22f0291992ad183d5cc48ebb6d2ce1a23c1717644ba2b0745"
+    },
+    {
+      "index": 9,
+      "rom_address": "05B8C7",
+      "file": "stripe_09.snes.bin",
+      "bytes": 85,
+      "sha256": "a0bfa1c19acc01ea3495733ec665165e9cf8390bfefa121a231d1de24d291499"
+    },
+    {
+      "index": 10,
+      "rom_address": "0CBFF1",
+      "file": "stripe_10.snes.bin",
+      "bytes": 1,
+      "sha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89"
+    },
+    {
+      "index": 11,
+      "rom_address": "0CBFC3",
+      "file": "stripe_11.snes.bin",
+      "bytes": 47,
+      "sha256": "3c84b9aef0416c588a6e714b623118d988b7414e93c4471b546547279cb7a690"
+    },
+    {
+      "index": 12,
+      "rom_address": "0CBF8E",
+      "file": "stripe_12.snes.bin",
+      "bytes": 53,
+      "sha256": "e9ad0d1a2999ede48fa597c7dd1254a5e06e65099dbd1529319a5a63df31de1c"
+    },
+    {
+      "index": 13,
+      "rom_address": "0CBF59",
+      "file": "stripe_13.snes.bin",
+      "bytes": 53,
+      "sha256": "718586295e8e79fe2cb18bce98415a6f2eca47388570b6b2dd505d92e2a5e553"
+    },
+    {
+      "index": 14,
+      "rom_address": "0CBF24",
+      "file": "stripe_14.snes.bin",
+      "bytes": 53,
+      "sha256": "4b48806a995318e48a246d4b0a729c635ef15190c0ee02ae26266262be41bb5e"
+    },
+    {
+      "index": 15,
+      "rom_address": "0CBEEF",
+      "file": "stripe_15.snes.bin",
+      "bytes": 53,
+      "sha256": "ca38d39c9f10c8f905bfa70dfdc12c45b7a1be6b40a42aee1ca4335549474d67"
+    },
+    {
+      "index": 16,
+      "rom_address": "0CBEBA",
+      "file": "stripe_16.snes.bin",
+      "bytes": 53,
+      "sha256": "44ecdd9bb4a9696a02e7de114306e19dd73eebf40ba8c11acf0e416bc25bb47a"
+    },
+    {
+      "index": 17,
+      "rom_address": "0CBE85",
+      "file": "stripe_17.snes.bin",
+      "bytes": 53,
+      "sha256": "010a9f64727cab1421d89db17e2df8d071c8cf9a6d84ee2bf2263ffc1605d6ac"
+    },
+    {
+      "index": 18,
+      "rom_address": "0CC165",
+      "file": "stripe_18.snes.bin",
+      "bytes": 43,
+      "sha256": "a1e8d1965dc2a6346e73e1cb9232b8f3e701063ab035847bae6f37183ebbdf81"
+    },
+    {
+      "index": 19,
+      "rom_address": "0CC130",
+      "file": "stripe_19.snes.bin",
+      "bytes": 53,
+      "sha256": "1be4dec077d268170e63b58fbb1ab48e74365b94b4ea22864ef4bd46d8704633"
+    },
+    {
+      "index": 20,
+      "rom_address": "0CC0FB",
+      "file": "stripe_20.snes.bin",
+      "bytes": 53,
+      "sha256": "22bb0f25bda5032e9dfad2bcfd7aa6726f9276b7c45934e57bf330e1d35b53be"
+    },
+    {
+      "index": 21,
+      "rom_address": "0CC0C6",
+      "file": "stripe_21.snes.bin",
+      "bytes": 53,
+      "sha256": "033f946f1b20cbb8e5cee85480a45d9bc73d9f094b83a6a1cb076d8acaeda4fd"
+    },
+    {
+      "index": 22,
+      "rom_address": "0CC091",
+      "file": "stripe_22.snes.bin",
+      "bytes": 53,
+      "sha256": "8c430b7d08f42129dededb91e5e51a352a75e1b625c6e5f7f5a0615142fa7595"
+    },
+    {
+      "index": 23,
+      "rom_address": "0CC05C",
+      "file": "stripe_23.snes.bin",
+      "bytes": 53,
+      "sha256": "6d8bdddccf8ab1610d91c45df2365314dd9c30cbda82645c60d53cf43f61f934"
+    },
+    {
+      "index": 24,
+      "rom_address": "0CC027",
+      "file": "stripe_24.snes.bin",
+      "bytes": 53,
+      "sha256": "e00b9b88ea80a6ecf07697a205be425919f2274b2c1a7250adbd55ed804f359b"
+    },
+    {
+      "index": 25,
+      "rom_address": "0CBFF2",
+      "file": "stripe_25.snes.bin",
+      "bytes": 53,
+      "sha256": "6987928e8261488c4fadc77c887d1d01291bc7fb6e4d4ab2d0d1fbc29b1b1725"
+    },
+    {
+      "index": 26,
+      "rom_address": "0CBFF1",
+      "file": "stripe_26.snes.bin",
+      "bytes": 1,
+      "sha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89"
+    },
+    {
+      "index": 27,
+      "rom_address": "0CC2CE",
+      "file": "stripe_27.snes.bin",
+      "bytes": 43,
+      "sha256": "a2faee95117ec12b805bb35682351c64b914912f453656f6e941fb6b1c511b82"
+    },
+    {
+      "index": 28,
+      "rom_address": "0CC299",
+      "file": "stripe_28.snes.bin",
+      "bytes": 53,
+      "sha256": "e21a1d7ab0a65067d27e0a9d5fe281e9ca0db62017be845355d35a0c6b5766bb"
+    },
+    {
+      "index": 29,
+      "rom_address": "0CC264",
+      "file": "stripe_29.snes.bin",
+      "bytes": 53,
+      "sha256": "bb6f7884025fd0dfd1872993f4a87a91d5cbe1b092cf787cd53900e0ae34fc70"
+    },
+    {
+      "index": 30,
+      "rom_address": "0CC22F",
+      "file": "stripe_30.snes.bin",
+      "bytes": 53,
+      "sha256": "add3d4d8e68dd610ba44e57091cad6ea1d0acebfce716678a334bb71d0dab490"
+    },
+    {
+      "index": 31,
+      "rom_address": "0CC1FA",
+      "file": "stripe_31.snes.bin",
+      "bytes": 53,
+      "sha256": "bfbd3d7851207972982ba50f4b620d36e4e3f7134066aaf864d1d5898ee9aa86"
+    },
+    {
+      "index": 32,
+      "rom_address": "0CC1C5",
+      "file": "stripe_32.snes.bin",
+      "bytes": 53,
+      "sha256": "45cf7577a2675481ee50e76d71be03e6065bbbe7bda4f2f128d655360889498d"
+    },
+    {
+      "index": 33,
+      "rom_address": "0CC190",
+      "file": "stripe_33.snes.bin",
+      "bytes": 53,
+      "sha256": "3851e7ceff578c01f56d7f5027538402b4a9a2bbf6ce46aa2a604fbcf447d950"
+    },
+    {
+      "index": 34,
+      "rom_address": "0CC46C",
+      "file": "stripe_34.snes.bin",
+      "bytes": 51,
+      "sha256": "529271308fb9c6b0afe7870c852c9ea63fe1fcb3fffcef5a402ad5869672cf53"
+    },
+    {
+      "index": 35,
+      "rom_address": "0CC437",
+      "file": "stripe_35.snes.bin",
+      "bytes": 53,
+      "sha256": "cb5e3c3f3bd343e88158b101022ee54ad5fdfb2ec4c265136afd5bd672c70aeb"
+    },
+    {
+      "index": 36,
+      "rom_address": "0CC402",
+      "file": "stripe_36.snes.bin",
+      "bytes": 53,
+      "sha256": "46c7e7c075dbfd6f494a8aa80588e389de9dba2eb4279e98fb176cefcebc106d"
+    },
+    {
+      "index": 37,
+      "rom_address": "0CC3CD",
+      "file": "stripe_37.snes.bin",
+      "bytes": 53,
+      "sha256": "38068f50b01949ffb1a31a50eb78425620538ac7132aea7eec5b5a918d2f659a"
+    },
+    {
+      "index": 38,
+      "rom_address": "0CC398",
+      "file": "stripe_38.snes.bin",
+      "bytes": 53,
+      "sha256": "081e6652c121c586733ea3b5bf6a769ad55ddd79a2361bed153a2350c75cdfef"
+    },
+    {
+      "index": 39,
+      "rom_address": "0CC363",
+      "file": "stripe_39.snes.bin",
+      "bytes": 53,
+      "sha256": "a8a1fb087400886db57201c531f860cc66fd2975c441d43ee24a809e617cb056"
+    },
+    {
+      "index": 40,
+      "rom_address": "0CC32E",
+      "file": "stripe_40.snes.bin",
+      "bytes": 53,
+      "sha256": "8e00721e44c1f9f009708b64a52ca7b766f1a91625beb82d676499210d76c9d2"
+    },
+    {
+      "index": 41,
+      "rom_address": "0CC2F9",
+      "file": "stripe_41.snes.bin",
+      "bytes": 53,
+      "sha256": "67590090e21b113bca6f579e17e8a2928f9a77dc3b0396e22f42624f468c6704"
+    },
+    {
+      "index": 42,
+      "rom_address": "0CBFF1",
+      "file": "stripe_42.snes.bin",
+      "bytes": 1,
+      "sha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89"
+    },
+    {
+      "index": 43,
+      "rom_address": "0CC5DD",
+      "file": "stripe_43.snes.bin",
+      "bytes": 53,
+      "sha256": "24af3802b77be9bf345c0b80c0e5edc0a791f73156973ce9555ebb6713e29399"
+    },
+    {
+      "index": 44,
+      "rom_address": "0CC5A8",
+      "file": "stripe_44.snes.bin",
+      "bytes": 53,
+      "sha256": "99d1d69d74e76bb297fd1bceb28743667de5b20af98569f3e2209334b07ba95d"
+    },
+    {
+      "index": 45,
+      "rom_address": "0CC573",
+      "file": "stripe_45.snes.bin",
+      "bytes": 53,
+      "sha256": "21b5db067afc98ab92fd84d49eb723c6cf5da9120592d9797375d1e655170d25"
+    },
+    {
+      "index": 46,
+      "rom_address": "0CC53E",
+      "file": "stripe_46.snes.bin",
+      "bytes": 53,
+      "sha256": "6f82852ece5cd8ecf0cb4520b7385e6282c4bedcea811b9f00e81769c58c216e"
+    },
+    {
+      "index": 47,
+      "rom_address": "0CC509",
+      "file": "stripe_47.snes.bin",
+      "bytes": 53,
+      "sha256": "7588e5be80c15f951aea57d74317b7ec86fbfc5658296b5f3a50d9560c5b4023"
+    },
+    {
+      "index": 48,
+      "rom_address": "0CC4D4",
+      "file": "stripe_48.snes.bin",
+      "bytes": 53,
+      "sha256": "f27fbe11f459a78abeadc89f3cf706b98060d2d07b3847b9819ecf0b40907773"
+    },
+    {
+      "index": 49,
+      "rom_address": "0CC49F",
+      "file": "stripe_49.snes.bin",
+      "bytes": 53,
+      "sha256": "d87d14eb65578e7b68309d61f7e1dcab9a76e8d1dd110ed23fdaa0f1077c7ad2"
+    },
+    {
+      "index": 50,
+      "rom_address": "0CC785",
+      "file": "stripe_50.snes.bin",
+      "bytes": 53,
+      "sha256": "ccc2473c6c78f5bf1ed313933bb6caa91ff496ffc53ac1fb402b8a7a2190453f"
+    },
+    {
+      "index": 51,
+      "rom_address": "0CC750",
+      "file": "stripe_51.snes.bin",
+      "bytes": 53,
+      "sha256": "d91e918d8789200141ac9bd34957f57e7d4c3a2cd102fdda0d974fe0daff3af6"
+    },
+    {
+      "index": 52,
+      "rom_address": "0CC71B",
+      "file": "stripe_52.snes.bin",
+      "bytes": 53,
+      "sha256": "62cd53a6996ddb837038626f9e9a38642838cb8509d2cd09bc5c3815f7c9576b"
+    },
+    {
+      "index": 53,
+      "rom_address": "0CC6E6",
+      "file": "stripe_53.snes.bin",
+      "bytes": 53,
+      "sha256": "144fcd9942ba0210b64602d5658b8d6396326ce00b4c7431fdf0a1079dff2abd"
+    },
+    {
+      "index": 54,
+      "rom_address": "0CC6B1",
+      "file": "stripe_54.snes.bin",
+      "bytes": 53,
+      "sha256": "f3d0df6340cafe1e36c921412493b649af0207ecdc5e039baf35eec549cb82c2"
+    },
+    {
+      "index": 55,
+      "rom_address": "0CC67C",
+      "file": "stripe_55.snes.bin",
+      "bytes": 53,
+      "sha256": "93fbf27c313dc9d7072ef8b680a41ea44194d222991ee8518d421cac429dee89"
+    },
+    {
+      "index": 56,
+      "rom_address": "0CC647",
+      "file": "stripe_56.snes.bin",
+      "bytes": 53,
+      "sha256": "e5d1bd3e1af10712f9cee8db349f6ec82b5b3ee840233cab37ad6b992ab54593"
+    },
+    {
+      "index": 57,
+      "rom_address": "0CC612",
+      "file": "stripe_57.snes.bin",
+      "bytes": 53,
+      "sha256": "978eed3385c7ecc29260366eec06b1750332180004c6e9b22c41f018e0f41b5d"
+    },
+    {
+      "index": 58,
+      "rom_address": "0CC92D",
+      "file": "stripe_58.snes.bin",
+      "bytes": 33,
+      "sha256": "fd60d5246978588fd12732a5748871c359c502414303aaaa6316e4a7b5ecd1c5"
+    },
+    {
+      "index": 59,
+      "rom_address": "0CC8F8",
+      "file": "stripe_59.snes.bin",
+      "bytes": 53,
+      "sha256": "feafb02a45ba4230fcfe7c46c0e51b117ed303eaae6badd22e183c666a7686b6"
+    },
+    {
+      "index": 60,
+      "rom_address": "0CC8C3",
+      "file": "stripe_60.snes.bin",
+      "bytes": 53,
+      "sha256": "b80ef6b083b680cffcffb9e699c68db02466e149a14b866edcc4388fb13db002"
+    },
+    {
+      "index": 61,
+      "rom_address": "0CC88E",
+      "file": "stripe_61.snes.bin",
+      "bytes": 53,
+      "sha256": "d09e3ebcd25d7fa5e35ff04301dcd45e5dba33ab5f9d44dd0e8c375a6abdfb38"
+    },
+    {
+      "index": 62,
+      "rom_address": "0CC859",
+      "file": "stripe_62.snes.bin",
+      "bytes": 53,
+      "sha256": "9603cb8e6ae195e8975f38ce23cae587a25f7282ac6b65f4e9a24113ca68806c"
+    },
+    {
+      "index": 63,
+      "rom_address": "0CC824",
+      "file": "stripe_63.snes.bin",
+      "bytes": 53,
+      "sha256": "9167ba6ef5c644f2098a7976805803c9bf824d2f92b7b76862bb9eba9b5171dc"
+    },
+    {
+      "index": 64,
+      "rom_address": "0CC7EF",
+      "file": "stripe_64.snes.bin",
+      "bytes": 53,
+      "sha256": "398a4d12684b39c2b8a17fe0b0d6be3c0e0db2ece9f84eab25ce1184f25637a0"
+    },
+    {
+      "index": 65,
+      "rom_address": "0CC7BA",
+      "file": "stripe_65.snes.bin",
+      "bytes": 53,
+      "sha256": "14c9803e3a9640b95df1396df57e07b57f1520db7371581a126d21f058d95ee5"
+    },
+    {
+      "index": 66,
+      "rom_address": "0CBA56",
+      "file": "stripe_66.snes.bin",
+      "bytes": 355,
+      "sha256": "12db664b00acb34f20db1677a0002a3e1e758642343390e9affb873c2e9f4517"
+    },
+    {
+      "index": 67,
+      "rom_address": "0CBBB9",
+      "file": "stripe_67.snes.bin",
+      "bytes": 329,
+      "sha256": "80586544897a5c8e7fbe094a3a87799f1aa79daae807055e4d00a2f090cdba99"
+    },
+    {
+      "index": 68,
+      "rom_address": "0CB9BF",
+      "file": "stripe_68.snes.bin",
+      "bytes": 151,
+      "sha256": "06a4dc35c7ba12541ac5599f2970c4f931c19bc077131111f18da1b4b000d198"
+    },
+    {
+      "index": 69,
+      "rom_address": "0C9380",
+      "file": "stripe_69.snes.bin",
+      "bytes": 13,
+      "sha256": "c00567434fa3469ea55c404037fc9f25c5199f1d7e0b32bc8ceefdac85a3198d"
+    },
+    {
+      "index": 70,
+      "rom_address": "0CB636",
+      "file": "stripe_70.snes.bin",
+      "bytes": 57,
+      "sha256": "29804ad430aafb123d06c213ae7602763e9c4110e3d76ffe96df361f0abf4782"
+    },
+    {
+      "index": 71,
+      "rom_address": "0DF300",
+      "file": "stripe_71.snes.bin",
+      "bytes": 301,
+      "sha256": "68f331883d77791ebe507338b1c214707d2d7a59224be4d047e7215bccf9a281"
+    },
+    {
+      "index": 72,
+      "rom_address": "0DF42D",
+      "file": "stripe_72.snes.bin",
+      "bytes": 325,
+      "sha256": "5ccae035ff9b4c447bd13b07edc289150cf68fa50d16612b727375dd54a4b89b"
+    },
+    {
+      "index": 73,
+      "rom_address": "0DF572",
+      "file": "stripe_73.snes.bin",
+      "bytes": 249,
+      "sha256": "b02c61fa59f4741ea8b494f38f72638607cc2f6b504971bdc641de05f4bf26e2"
+    },
+    {
+      "index": 74,
+      "rom_address": "0DF66B",
+      "file": "stripe_74.snes.bin",
+      "bytes": 215,
+      "sha256": "b2762c7eb8a8474b06b28c731b7eb59edc6aeb902e2d7797b32422bb21e9389f"
+    },
+    {
+      "index": 75,
+      "rom_address": "0DF742",
+      "file": "stripe_75.snes.bin",
+      "bytes": 245,
+      "sha256": "ba4d2e61235e1e8e6c667d58497e7171067ddf9978af280aea0e4b9653612e2d"
+    },
+    {
+      "index": 76,
+      "rom_address": "0DF837",
+      "file": "stripe_76.snes.bin",
+      "bytes": 195,
+      "sha256": "5483fcf16d770a884dc8ead37a1fdc3f287213f67b7b1349fe8176bf7fdc4b40"
+    },
+    {
+      "index": 77,
+      "rom_address": "0DF8FA",
+      "file": "stripe_77.snes.bin",
+      "bytes": 211,
+      "sha256": "d51106074d1dced13468328e3c1ba301dbe7543599631774c404edf1bb165b72"
+    },
+    {
+      "index": 78,
+      "rom_address": "0DF9CD",
+      "file": "stripe_78.snes.bin",
+      "bytes": 203,
+      "sha256": "52e14cd86ff065bd0ac417e1ab5905cb19152bc952962857c5336434fd2e681c"
+    },
+    {
+      "index": 79,
+      "rom_address": "0DFA98",
+      "file": "stripe_79.snes.bin",
+      "bytes": 219,
+      "sha256": "8d9cf38d2c0dd039946345917729c926731bc4f0a51c1b1caf41bc29391e5d44"
+    },
+    {
+      "index": 80,
+      "rom_address": "0DFB73",
+      "file": "stripe_80.snes.bin",
+      "bytes": 229,
+      "sha256": "587625acf2be436d0f0a12eee578b70d0e1eaed7f1b0a83ac2b7ae56b0d1301c"
+    },
+    {
+      "index": 81,
+      "rom_address": "0DFC58",
+      "file": "stripe_81.snes.bin",
+      "bytes": 125,
+      "sha256": "d289e8409d52f4b1c3f4ebb7af0985f06b9e3f1c0dc010d3c50e919d664413da"
+    },
+    {
+      "index": 82,
+      "rom_address": "0DFCD5",
+      "file": "stripe_82.snes.bin",
+      "bytes": 135,
+      "sha256": "b86422027909ea1697d05482da53db48c644e1f9d95c01f8ffe6085ac9ceecca"
+    },
+    {
+      "index": 83,
+      "rom_address": "0DFD5C",
+      "file": "stripe_83.snes.bin",
+      "bytes": 237,
+      "sha256": "f5385510ec82eae8f7cd50fa136f41c511825ea007db927c03e95f9731560165"
+    },
+    {
+      "index": 84,
+      "rom_address": "0CBD02",
+      "file": "stripe_84.snes.bin",
+      "bytes": 387,
+      "sha256": "b42086c57046a5c538a7762acd261345f24776e00fbc0ea4fe5438336a08028b"
+    }
+  ],
+  "layer3_image_streams_snes_stripe_commands": [
+    {
+      "index": 0,
+      "rom_address": "059549",
+      "file": "layer3_00.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 1,
+      "rom_address": "059549",
+      "file": "layer3_01.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 2,
+      "rom_address": "059087",
+      "file": "layer3_02.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 3,
+      "rom_address": "059549",
+      "file": "layer3_03.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 4,
+      "rom_address": "059294",
+      "file": "layer3_04.snes.bin",
+      "bytes": 693,
+      "sha256": "c1b11e7e672f77608a6e6d7dd992638bf147fb6a542c5749e855f3d3d00c993d"
+    },
+    {
+      "index": 5,
+      "rom_address": "059AE0",
+      "file": "layer3_05.snes.bin",
+      "bytes": 1857,
+      "sha256": "497a4a52cd6f8afb0df3fcf5b67ffb50e25cb113b5e4cafa97228a47ae6a5522"
+    },
+    {
+      "index": 6,
+      "rom_address": "059549",
+      "file": "layer3_06.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 7,
+      "rom_address": "059549",
+      "file": "layer3_07.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 8,
+      "rom_address": "059087",
+      "file": "layer3_08.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 9,
+      "rom_address": "059549",
+      "file": "layer3_09.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 10,
+      "rom_address": "059549",
+      "file": "layer3_10.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 11,
+      "rom_address": "05A221",
+      "file": "layer3_11.snes.bin",
+      "bytes": 833,
+      "sha256": "22c5d5b38887c2cf92ffc5ea845ac28c1a70bf6b9b1a69a7e5998d04f40e7ae7"
+    },
+    {
+      "index": 12,
+      "rom_address": "059549",
+      "file": "layer3_12.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 13,
+      "rom_address": "059549",
+      "file": "layer3_13.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 14,
+      "rom_address": "059087",
+      "file": "layer3_14.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 15,
+      "rom_address": "059549",
+      "file": "layer3_15.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 16,
+      "rom_address": "059549",
+      "file": "layer3_16.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 17,
+      "rom_address": "0595DE",
+      "file": "layer3_17.snes.bin",
+      "bytes": 1081,
+      "sha256": "c68afb06a5ec1b46bab682fa185c91f01fac5d6edfaa6ed4bea0cc8741a833c6"
+    },
+    {
+      "index": 18,
+      "rom_address": "059549",
+      "file": "layer3_18.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 19,
+      "rom_address": "059549",
+      "file": "layer3_19.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 20,
+      "rom_address": "059087",
+      "file": "layer3_20.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 21,
+      "rom_address": "059549",
+      "file": "layer3_21.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 22,
+      "rom_address": "059549",
+      "file": "layer3_22.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 23,
+      "rom_address": "059087",
+      "file": "layer3_23.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 24,
+      "rom_address": "059549",
+      "file": "layer3_24.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 25,
+      "rom_address": "059549",
+      "file": "layer3_25.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 26,
+      "rom_address": "059087",
+      "file": "layer3_26.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 27,
+      "rom_address": "059549",
+      "file": "layer3_27.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 28,
+      "rom_address": "059549",
+      "file": "layer3_28.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 29,
+      "rom_address": "059A17",
+      "file": "layer3_29.snes.bin",
+      "bytes": 201,
+      "sha256": "23df5634c690c2c9ed2fc071feee519a9ffd3ffe096c81d24438d1c03d49d889"
+    },
+    {
+      "index": 30,
+      "rom_address": "059549",
+      "file": "layer3_30.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 31,
+      "rom_address": "059549",
+      "file": "layer3_31.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 32,
+      "rom_address": "059087",
+      "file": "layer3_32.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 33,
+      "rom_address": "059549",
+      "file": "layer3_33.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 34,
+      "rom_address": "059549",
+      "file": "layer3_34.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 35,
+      "rom_address": "059087",
+      "file": "layer3_35.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 36,
+      "rom_address": "059549",
+      "file": "layer3_36.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 37,
+      "rom_address": "059549",
+      "file": "layer3_37.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 38,
+      "rom_address": "059087",
+      "file": "layer3_38.snes.bin",
+      "bytes": 525,
+      "sha256": "b6301613aead3f3eb5df91b55440b3f82a9055a59940e3509c48ac338ecd046e"
+    },
+    {
+      "index": 39,
+      "rom_address": "059549",
+      "file": "layer3_39.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 40,
+      "rom_address": "059549",
+      "file": "layer3_40.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 41,
+      "rom_address": "0595DE",
+      "file": "layer3_41.snes.bin",
+      "bytes": 1081,
+      "sha256": "c68afb06a5ec1b46bab682fa185c91f01fac5d6edfaa6ed4bea0cc8741a833c6"
+    },
+    {
+      "index": 42,
+      "rom_address": "059549",
+      "file": "layer3_42.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 43,
+      "rom_address": "059549",
+      "file": "layer3_43.snes.bin",
+      "bytes": 149,
+      "sha256": "64e9665e6249a11ab85eb8504984a1cec141c08eaea47b228a12811dca4c958c"
+    },
+    {
+      "index": 44,
+      "rom_address": "05A221",
+      "file": "layer3_44.snes.bin",
+      "bytes": 833,
+      "sha256": "22c5d5b38887c2cf92ffc5ea845ac28c1a70bf6b9b1a69a7e5998d04f40e7ae7"
+    }
+  ],
+  "limitations": [
+    "GFX32/33 retain decomp's decompressed source layout; SMW's runtime rearrangement must be ported for each animation/state.",
+    "Stripe and Layer 3 streams are preserved in source command/compression format and require a Genesis-native decoder and VRAM scheduler.",
+    "All outputs are extracted; the game does not yet load every palette, tileset, sprite set, or scene automatically."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "decomp SNES WRAM after LoadLevel, blocks_map16_table_lo/hi",
+  "wram_dump": "tools/emulators/snes_yi1_reference_repro/wram_video_3600.bin",
+  "source_files": [
+    "smw/src/smw_05.c:InitializeMap16Pointers",
+    "smw/src/smw_0d.c:level object handlers"
+  ],
+  "low_table": "0x0C800",
+  "high_table": "0x1C800",
+  "screen_base": "0xC800",
+  "screen_stride": "0x1B0",
+  "screens": 20,
+  "width_map16": 320,
+  "height_map16": 27,
+  "empty_map16_id": "0x0025",
+  "map16_ids_present": 72
+}

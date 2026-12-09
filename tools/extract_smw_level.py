@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Extract compact level object descriptors from the SMW US ROM.
+
+This reads the same Layer 1 pointer table used by smw/assets/compile_resources.py
+and emits no ROM bytes or graphics, only the selected level's object records.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+from pathlib import Path
+
+EXPECTED_US_SHA1 = "6B47BB75D16514B6A476AA0C73A683A2A4C18765"
+LAYER1_POINTERS = 0x05E000
+SPRITE_POINTERS = 0x05EC00
+SPRITE_BANK_TABLE = 0x0EF100
+GENESIS_ROOT = Path(__file__).resolve().parents[1]
+
+
+class LoRom:
+    def __init__(self, path: Path, allow_non_us: bool = False):
+        self.data = path.read_bytes()
+        if len(self.data) % 0x100000 == 0x200:
+            self.data = self.data[0x200:]
+        digest = hashlib.sha1(self.data).hexdigest().upper()
+        if digest != EXPECTED_US_SHA1 and not allow_non_us:
+            raise ValueError(
+                f"ROM SHA1 {digest} is not the supported US ROM. "
+                "Use --allow-non-us only for a compatible modified ROM."
+            )
+
+    def byte(self, address: int) -> int:
+        offset = ((address >> 16) & 0x7F) * 0x8000 + (address & 0x7FFF)
+        return self.data[offset]
+
+    def word(self, address: int) -> int:
+        return self.byte(address) | (self.byte(address + 1) << 8)
+
+    def long(self, address: int) -> int:
+        return self.word(address) | (self.byte(address + 2) << 16)
+
+
+def read_level(rom: LoRom, level_id: int):
+    address = rom.long(LAYER1_POINTERS + level_id * 3)
+    header = [rom.byte(address + i) for i in range(5)]
+    screens = (header[0] & 0x1F) + 1
+    level_mode = header[1] & 0x1F
+    tileset = header[4] & 0x0F
+    # LoadLevel reads these same LevelInfo bytes and lookup tables before it
+    # starts the level.  Keep the Genesis spawn and initial Layer 1 view tied
+    # to that entrance instead of guessing a walkable tile later.
+    x_setting = rom.byte(0x05F200 + level_id)
+    y_setting = rom.byte(0x05F000 + level_id)
+    layer1_scroll_setting = rom.byte(0x05F400 + level_id)
+    x_low = (0x10, 0x80, 0x00, 0xE0, 0x10, 0x70, 0x00, 0xE0)
+    x_high = (0, 0, 0, 0, 1, 1, 1, 1)
+    y_low = (0x00, 0x30, 0x60, 0x80, 0xA0, 0xB0, 0xC0, 0xE0,
+             0x10, 0x30, 0x50, 0x60, 0x70, 0x90, 0x00, 0x00)
+    y_high = (0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1)
+    camera_y_low = (0x00, 0x60, 0xC0, 0x00)
+    start_x = (x_high[x_setting & 7] << 8) | x_low[x_setting & 7]
+    start_y = (y_high[y_setting & 0x0F] << 8) | y_low[y_setting & 0x0F]
+    camera_y = camera_y_low[(layer1_scroll_setting & 0x0C) >> 2]
+    if level_mode not in (0, 1, 2, 12, 14, 15, 17):
+        raise ValueError(f"Unsupported level mode {level_mode} for horizontal importer")
+
+    cursor = address + 5
+    screen = 0
+    records = []
+    while True:
+        b0, b1, size = rom.byte(cursor), rom.byte(cursor + 1), rom.byte(cursor + 2)
+        cursor += 3
+        if b0 == 0xFF:
+            break
+        if b0 & 0x80:
+            screen += 1
+        object_id = (b1 >> 4) | ((b0 & 0x60) >> 1)
+        # LoadLevelDataObject packs the object position as
+        # blocks_sub_scr_pos = ((b0 & 0x0F) << 4) | (b1 & 0x0F):
+        # b0's nibble is the row, b1's nibble is the column.  Bit 4 of b0
+        # selects the next 16-row page in the 32-row layer buffer.
+        x = screen * 16 + (b1 & 0x0F)
+        y = (b0 & 0x0F) + (16 if b0 & 0x10 else 0)
+        extra = None
+        if object_id == 0 and size == 0:
+            extra = rom.byte(cursor)
+            cursor += 1
+        elif object_id in (0x22, 0x23):
+            extra = rom.byte(cursor)
+            cursor += 1
+        elif object_id == 0x27:
+            extra = rom.word(cursor)
+            cursor += 2
+        records.append((x, y, object_id, size, 0xFFFF if extra is None else extra))
+
+    if screen >= screens:
+        raise ValueError(f"Object stream advances to screen {screen}, header has {screens}")
+
+    sprite_pointer = rom.word(SPRITE_POINTERS + level_id * 2)
+    sprite_bank = rom.byte(SPRITE_BANK_TABLE + level_id) if rom.byte(0x05D8F5) == 0x22 else 7
+    sprite_address = (sprite_bank << 16) | sprite_pointer
+    sprite_cursor = sprite_address + 1  # first byte is sprite-memory/buoyancy header
+    sprites = []
+    while rom.byte(sprite_cursor) != 0xFF:
+        y_byte, x_byte, sprite_id = (rom.byte(sprite_cursor + i) for i in range(3))
+        screen_x = ((8 * y_byte) & 0x10) | (x_byte & 0x0F)
+        x = screen_x * 256 + (x_byte & 0xF0)
+        y = (y_byte & 0xF0) | ((y_byte & 0x0D) << 8)
+        sprites.append((x, y, sprite_id))
+        sprite_cursor += 3
+
+    return (address, header, screens, level_mode, tileset, start_x, start_y,
+            camera_y, records, sprites)
+
+
+def emit_header(path: Path, level_id: int, header_data):
+    address, header, screens, mode, tileset, start_x, start_y, camera_y, records, sprites = header_data
+    lines = [
+        "/* Generated by tools/extract_smw_level.py; object data only. */",
+        "#ifndef SMW_LEVEL_105_H",
+        "#define SMW_LEVEL_105_H",
+        "#include <genesis.h>",
+        "typedef struct SmwLevelObject { u16 x; u8 y; u8 id; u8 size; u16 extra; } SmwLevelObject;",
+        "typedef struct SmwLevelSprite { u16 x; u16 y; u8 id; } SmwLevelSprite;",
+        f"#define SMW_LEVEL_ID 0x{level_id:03X}",
+        f"#define SMW_LEVEL_SCREENS {screens}",
+        f"#define SMW_LEVEL_MODE {mode}",
+        f"#define SMW_LEVEL_TILESET {tileset}",
+        f"#define SMW_LEVEL_START_X {start_x}",
+        f"#define SMW_LEVEL_START_Y {start_y}",
+        f"#define SMW_LEVEL_CAMERA_Y {camera_y}",
+        f"#define SMW_LEVEL_OBJECT_COUNT {len(records)}",
+        "static const SmwLevelObject smwLevelObjects[SMW_LEVEL_OBJECT_COUNT] = {",
+    ]
+    for x, y, object_id, size, extra in records:
+        lines.append(f"    {{ {x}, {y}, 0x{object_id:02X}, 0x{size:02X}, 0x{extra:04X} }},")
+    lines.extend(["};", f"#define SMW_LEVEL_SPRITE_COUNT {len(sprites)}",
+                  "static const SmwLevelSprite smwLevelSprites[SMW_LEVEL_SPRITE_COUNT] = {"])
+    for x, y, sprite_id in sprites:
+        lines.append(f"    {{ {x}, {y}, 0x{sprite_id:02X} }},")
+    lines.extend(["};", "#endif", ""])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines), encoding="utf-8")
+    supported_ids = {0x0F, 0x12, 0x13, 0x14, 0x15, 0x17, 0x1F, 0x21, 0x39, 0x3A, 0x3F}
+    supported = sum(1 for _, _, object_id, _, _ in records if object_id in supported_ids)
+    print(
+        f"Level 0x{level_id:03X}: ROM {address:06X}, {screens} screens, "
+        f"mode {mode}, tileset {tileset}, entrance ({start_x},{start_y}), "
+        f"cameraY {camera_y}, {len(records)} objects "
+        f"({supported} handled), {len(sprites)} sprites emitted to {path}"
+    )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rom", type=Path, default=GENESIS_ROOT.parent / "smw" / "smw.sfc")
+    parser.add_argument("--level", type=lambda s: int(s, 0), default=0x105)
+    parser.add_argument("--output", type=Path, default=GENESIS_ROOT / "inc" / "smw_level_105.h")
+    parser.add_argument("--allow-non-us", action="store_true")
+    args = parser.parse_args()
+    rom = LoRom(args.rom, args.allow_non_us)
+    data = read_level(rom, args.level)
+    emit_header(args.output, args.level, data)
+
+
+if __name__ == "__main__":
+    main()

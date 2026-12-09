@@ -1,0 +1,35 @@
+# Build artifacts
+out/
+*.o
+*.bin
+*.elf
+*.map
+*.sym
+*.lst
+*.log
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Emulator outputs
+*.mkv
+*.png
+*.bmp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SGDK (local installation)
+sgdk*/
+*.dll
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+tmp/

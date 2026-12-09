@@ -1,0 +1,14 @@
+{
+  "source_rom_sha1": "6B47BB75D16514B6A476AA0C73A683A2A4C18765",
+  "source_vram": "genesis/tools/emulators/snes_yi1_vram_3600.bin",
+  "source_vram_sha256": "7581c91e39da0592454a7175e4e2fab47aa9642683f45b176aed0e4c68d87c0a",
+  "source_tile_range": "000-3FF",
+  "tile_count": 1024,
+  "unique_tile_count": 689,
+  "duplicate_tiles_removed": 335,
+  "vram_bytes_saved": 10720,
+  "source_format": "SNES 4bpp planar, 32 bytes/tile",
+  "genesis_format": "SGDK packed 4bpp, 32 bytes/tile",
+  "binary_sha256": "ebd642f7a4d6199f04723f66e38adfe4663eedaac7ba818dbd6368c7ab6e18db",
+  "capture_scene": "Vanilla level 105 (Yoshi's Island 1), after source ROM startup and level entry."
+}
